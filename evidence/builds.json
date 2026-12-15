@@ -1,0 +1,3446 @@
+{
+  "common": 1819,
+  "earlier_only": 10,
+  "later_only": 19,
+  "earlier": {
+    "sha256": "c6dfa0abf5501b8c53484a120be7c5f487249180c50e381c9316dc7205dcf172",
+    "resolved": 1829,
+    "selected": [
+      {
+        "type": "SkydiveStatsig",
+        "context": "Skydive.SkydiveStatsig",
+        "kind": "struct",
+        "offset": "0xe64104",
+        "fields": [
+          "fpsCap",
+          "modelSpeeds",
+          "instantTyping",
+          "recordingsAllowed",
+          "reconnectReasons",
+          "transceiverPrompt",
+          "onboardingPractice",
+          "engines",
+          "prompt",
+          "refresh"
+        ]
+      },
+      {
+        "type": "PictureMode",
+        "context": "PictureMode",
+        "kind": "enum",
+        "offset": "0xe6476c",
+        "fields": [
+          "live",
+          "warmupIdle",
+          "warmupRequested",
+          "warmupEncoding",
+          "warmupSent"
+        ]
+      },
+      {
+        "type": "FrameDisplay",
+        "context": "Skydive.DesktopVideo.FrameDisplay",
+        "kind": "struct",
+        "offset": "0xe647b8",
+        "fields": [
+          "dimensions",
+          "pictureWidths",
+          "inspection",
+          "target",
+          "cutoff"
+        ]
+      },
+      {
+        "type": "LocalDisplayCapture",
+        "context": "LocalDisplayCapture",
+        "kind": "struct",
+        "offset": "0xe64804",
+        "fields": [
+          "target",
+          "filter",
+          "configuration",
+          "activeSize",
+          "frameSize",
+          "cursor",
+          "padding",
+          "composition",
+          "thumbnails"
+        ]
+      },
+      {
+        "type": "ThumbnailBatch",
+        "context": "Skydive.ThumbnailBatch",
+        "kind": "struct",
+        "offset": "0xe64880",
+        "fields": [
+          "settings",
+          "startedAt",
+          "images",
+          "tiles",
+          "completeness"
+        ]
+      },
+      {
+        "type": "Display",
+        "context": "Skydive.LocalDisplaySelection.Display",
+        "kind": "struct",
+        "offset": "0xe6495c",
+        "fields": [
+          "uuid",
+          "id",
+          "bounds",
+          "pixels",
+          "rotation"
+        ]
+      },
+      {
+        "type": "InspectionLayout",
+        "context": "Skydive.InspectionLayout",
+        "kind": "struct",
+        "offset": "0xe64be0",
+        "fields": [
+          "activeSize",
+          "multiDisplay"
+        ]
+      },
+      {
+        "type": "MultiDisplayComposition",
+        "context": "Skydive.MultiDisplayComposition",
+        "kind": "struct",
+        "offset": "0xe64c08",
+        "fields": [
+          "bounds",
+          "activeFrame",
+          "activeIndex",
+          "tiles",
+          "placeholder",
+          "background",
+          "outlinedBackgrounds",
+          "renderer",
+          "colorMatrix"
+        ]
+      },
+      {
+        "type": "KeyboardFocus",
+        "context": "KeyboardFocus",
+        "kind": "enum",
+        "offset": "0xe68a28",
+        "fields": [
+          "native",
+          "virtual"
+        ]
+      },
+      {
+        "type": "UserInputInterruption",
+        "context": "Skydive.UserInputInterruption",
+        "kind": "class",
+        "offset": "0xe68d04",
+        "fields": [
+          "state",
+          "cleanup",
+          "changes",
+          "hasConflictingHold",
+          "physicalModifierFlags"
+        ]
+      },
+      {
+        "type": "State",
+        "context": "State",
+        "kind": "struct",
+        "offset": "0xe68d50",
+        "fields": [
+          "revision",
+          "boundaries",
+          "acknowledgedNackTimes",
+          "pressedButtons",
+          "activeScope",
+          "pointerUnavailable",
+          "pictureRequiredAfter",
+          "cleaningUp"
+        ]
+      },
+      {
+        "type": "Activity",
+        "context": "Skydive.UserInputInterruption.Activity",
+        "kind": "enum",
+        "offset": "0xe68dc0",
+        "fields": [
+          "pointer",
+          "keyboard",
+          "click"
+        ]
+      },
+      {
+        "type": "Observation",
+        "context": "Skydive.UserInputInterruption.Observation",
+        "kind": "struct",
+        "offset": "0xe68df4",
+        "fields": [
+          "revision",
+          "capturedAt",
+          "nack",
+          "advertisedNackTimes"
+        ]
+      },
+      {
+        "type": "Boundary",
+        "context": "Boundary",
+        "kind": "struct",
+        "offset": "0xe68e34",
+        "fields": [
+          "revision",
+          "latest",
+          "resumeAfter",
+          "began"
+        ]
+      },
+      {
+        "type": "FrameKey",
+        "context": "Skydive.AVASTiming.FrameKey",
+        "kind": "struct",
+        "offset": "0xe68ec4",
+        "fields": [
+          "session",
+          "capture"
+        ]
+      },
+      {
+        "type": "Stage",
+        "context": "Skydive.AVASTiming.Stage",
+        "kind": "enum",
+        "offset": "0xe68fcc",
+        "fields": [
+          "submitToReady",
+          "submitToAccepted",
+          "acceptedToReady",
+          "captureToReady",
+          "readyToStart",
+          "execution",
+          "videoQueueToSend",
+          "sendToFirstToken",
+          "inputPreparation",
+          "waitToInject",
+          "firstToken",
+          "betweenTokens"
+        ]
+      },
+      {
+        "type": "TransceiverAudioSpan",
+        "context": "Skydive.TransceiverAudioSpan",
+        "kind": "struct",
+        "offset": "0xe695b4",
+        "fields": [
+          "time",
+          "eventMode",
+          "consumedAt",
+          "samples",
+          "buffers"
+        ]
+      },
+      {
+        "type": "SkydiveAppSession",
+        "context": "Skydive.SkydiveAppSession",
+        "kind": "class",
+        "offset": "0xe69fa8",
+        "fields": [
+          "inspection",
+          "inspectionDeadlines",
+          "latestCapture",
+          "lastInspectionCapture",
+          "queues",
+          "submissionLookups",
+          "nextBatch",
+          "terminalCommands",
+          "pendingInput",
+          "pendingReview",
+          "needsUserPicture",
+          "steeringRevision",
+          "taskRevision",
+          "stateEpoch",
+          "memoryUpdates",
+          "pendingAttachments",
+          "historyArchive",
+          "historyID",
+          "inFlightSubmission",
+          "submissions",
+          "timingSessionID",
+          "submissionTiming",
+          "stopped",
+          "frameSubmissionFence",
+          "recentPictures",
+          "retiredPictureNTP",
+          "captureAfter",
+          "annotationDismissal",
+          "userInput",
+          "input",
+          "write",
+          "sendHistoryChunk",
+          "bufferedBytes",
+          "bufferChanges"
+        ]
+      },
+      {
+        "type": "Inspection",
+        "context": "Skydive.SkydiveAppSession.Inspection",
+        "kind": "struct",
+        "offset": "0xe6a150",
+        "fields": [
+          "id",
+          "display",
+          "source",
+          "started",
+          "submitted"
+        ]
+      },
+      {
+        "type": "Picture",
+        "context": "Skydive.SkydiveAppSession.Picture",
+        "kind": "struct",
+        "offset": "0xe6a1f8",
+        "fields": [
+          "ntp",
+          "observation",
+          "inspection"
+        ]
+      },
+      {
+        "type": "LocalAnnotationBoard",
+        "context": "Skydive.LocalAnnotationBoard",
+        "kind": "struct",
+        "offset": "0xe6c16c",
+        "fields": [
+          "displayUUID",
+          "ink"
+        ]
+      },
+      {
+        "type": "AppEventQueues",
+        "context": "Skydive.AppEventQueues",
+        "kind": "class",
+        "offset": "0xe6c194",
+        "fields": [
+          "actions",
+          "writes",
+          "queuedCommands",
+          "typing",
+          "deferred",
+          "saving"
+        ]
+      },
+      {
+        "type": "Action",
+        "context": "Skydive.AppEventQueues.Action",
+        "kind": "struct",
+        "offset": "0xe6c1ec",
+        "fields": [
+          "update",
+          "receivedAt",
+          "display",
+          "steering",
+          "observation",
+          "stopGate",
+          "timingEntry"
+        ]
+      },
+      {
+        "type": "Write",
+        "context": "Skydive.AppEventQueues.Write",
+        "kind": "multi-payload enum",
+        "offset": "0xe6c250",
+        "fields": [
+          "memory",
+          "assemble",
+          "attachment",
+          "accepted",
+          "rejected",
+          "submit"
+        ]
+      },
+      {
+        "type": "InkPreview",
+        "context": "InkPreview",
+        "kind": "struct",
+        "offset": "0xe6c2c4",
+        "fields": [
+          "id",
+          "picture",
+          "progress",
+          "ink"
+        ]
+      },
+      {
+        "type": "Preview",
+        "context": "Preview",
+        "kind": "struct",
+        "offset": "0xe6c304",
+        "fields": [
+          "id",
+          "placement",
+          "captureNTP",
+          "text"
+        ]
+      },
+      {
+        "type": "LiveTyping",
+        "context": "LiveTyping",
+        "kind": "struct",
+        "offset": "0xe6c344",
+        "fields": [
+          "begin",
+          "isCurrent",
+          "progress",
+          "literal",
+          "sentBytes",
+          "firstAction",
+          "interrupted"
+        ]
+      },
+      {
+        "type": "PrimaryHistoryRestore",
+        "context": "Skydive.PrimaryHistoryRestore",
+        "kind": "enum",
+        "offset": "0xe6c3a8",
+        "fields": [
+          "checkpoint",
+          "pagedTasks",
+          "pagedWithSequence",
+          "paged",
+          "complete"
+        ]
+      },
+      {
+        "type": "PendingAppAttachments",
+        "context": "Skydive.PendingAppAttachments",
+        "kind": "class",
+        "offset": "0xe6c3f4",
+        "fields": [
+          "update",
+          "remaining",
+          "assembler",
+          "request",
+          "bytes"
+        ]
+      },
+      {
+        "type": "Curve",
+        "context": "Skydive.PointerAccelerationProfile.Curve",
+        "kind": "multi-payload enum",
+        "offset": "0xe6de04",
+        "fields": [
+          "table",
+          "linear",
+          "parametric"
+        ]
+      },
+      {
+        "type": "Snapshot",
+        "context": "Skydive.PointerState.Snapshot",
+        "kind": "struct",
+        "offset": "0xe6dfc0",
+        "fields": [
+          "generation",
+          "display",
+          "treatment",
+          "modelAngle",
+          "userPosition",
+          "physicalMove",
+          "modelPosition",
+          "modelMouseAction",
+          "ownsCursor",
+          "awaitingFirstEvent",
+          "heldButtons",
+          "modelHidden",
+          "virtualInput",
+          "followsDisplays"
+        ]
+      },
+      {
+        "type": "Kind",
+        "context": "Skydive.CursorSample.Kind",
+        "kind": "enum",
+        "offset": "0xe6e0f8",
+        "fields": [
+          "move",
+          "down",
+          "drag",
+          "up"
+        ]
+      },
+      {
+        "type": "InputScope",
+        "context": "Skydive.VirtualInputRouter.InputScope",
+        "kind": "enum",
+        "offset": "0xe6ff78",
+        "fields": [
+          "desktop",
+          "absoluteMove",
+          "composer",
+          "virtualInput",
+          "nativeMenu"
+        ]
+      },
+      {
+        "type": "KeyboardTaps",
+        "context": "Skydive.PhysicalInputMonitor.KeyboardTaps",
+        "kind": "struct",
+        "offset": "0xe70fd8",
+        "fields": [
+          "generation",
+          "observer",
+          "capture"
+        ]
+      },
+      {
+        "type": "ScreenVideoEncoder",
+        "context": "DesktopCapture.ScreenVideoEncoder",
+        "kind": "class",
+        "offset": "0xe75864",
+        "fields": [
+          "codec",
+          "fps",
+          "width",
+          "height",
+          "quality",
+          "renderer",
+          "compression",
+          "mode"
+        ]
+      },
+      {
+        "type": "ClickPacing",
+        "context": "DesktopControl.ClickPacing",
+        "kind": "class",
+        "offset": "0xe7ae3c",
+        "fields": [
+          "present",
+          "review",
+          "monitor"
+        ]
+      },
+      {
+        "type": "Phase",
+        "context": "DesktopControl.ClickPacing.Phase",
+        "kind": "enum",
+        "offset": "0xe7ae70",
+        "fields": [
+          "reviewing",
+          "elapsed",
+          "continued"
+        ]
+      },
+      {
+        "type": "Review",
+        "context": "Review",
+        "kind": "struct",
+        "offset": "0xe7aea4",
+        "fields": [
+          "point",
+          "command",
+          "deadline",
+          "isCurrent",
+          "requestPicture",
+          "dismiss",
+          "phase"
+        ]
+      },
+      {
+        "type": "LocalCommandExecutor",
+        "context": "DesktopControl.LocalCommandExecutor",
+        "kind": "class",
+        "offset": "0xe7af34",
+        "fields": [
+          "isLocal",
+          "preflight",
+          "isSetUp",
+          "read",
+          "send",
+          "sendKeyboard",
+          "symbolicShortcut"
+        ]
+      },
+      {
+        "type": "CursorSpeed",
+        "context": "DesktopControl.CursorSpeed",
+        "kind": "enum",
+        "offset": "0xe7af98",
+        "fields": [
+          "deliberate",
+          "balanced",
+          "fast"
+        ]
+      },
+      {
+        "type": "DesktopActionKind",
+        "context": "DesktopControl.DesktopActionKind",
+        "kind": "enum",
+        "offset": "0xe7afcc",
+        "fields": [
+          "move",
+          "scroll",
+          "click",
+          "drag",
+          "key",
+          "text",
+          "drawing"
+        ]
+      },
+      {
+        "type": "DesktopAction",
+        "context": "DesktopControl.DesktopAction",
+        "kind": "enum",
+        "offset": "0xe7b030",
+        "fields": [
+          "move",
+          "pointerAngle",
+          "scroll",
+          "click",
+          "confirm",
+          "drag",
+          "press",
+          "hold",
+          "symbolicHotKey",
+          "text",
+          "ink",
+          "task",
+          "legacyTask",
+          "sleep",
+          "wait",
+          "cancelConfirmation",
+          "release",
+          "clearAnnotations",
+          "legacyStop"
+        ]
+      },
+      {
+        "type": "Canvas",
+        "context": "DesktopControl.DesktopCanvasWindows.Canvas",
+        "kind": "7",
+        "offset": "0xe7b150",
+        "fields": [
+          "id",
+          "window",
+          "isOpen",
+          "owner",
+          "drawing"
+        ]
+      },
+      {
+        "type": "DesktopDrawing",
+        "context": "DesktopControl.DesktopDrawing",
+        "kind": "struct",
+        "offset": "0xe7b1e0",
+        "fields": [
+          "kind",
+          "points",
+          "color",
+          "fillColor",
+          "strokeColor",
+          "width",
+          "radius",
+          "startAngle",
+          "sweep",
+          "id",
+          "text",
+          "fontSize",
+          "fontName",
+          "textStyle",
+          "emphasized",
+          "pictureSize"
+        ]
+      },
+      {
+        "type": "Kind",
+        "context": "DesktopControl.DesktopDrawing.Kind",
+        "kind": "enum",
+        "offset": "0xe7b2b0",
+        "fields": [
+          "box",
+          "fill",
+          "rect",
+          "line",
+          "circle",
+          "arc",
+          "polyline",
+          "label",
+          "platter"
+        ]
+      },
+      {
+        "type": "DesktopDrawingOverlay",
+        "context": "DesktopControl.DesktopDrawingOverlay",
+        "kind": "7",
+        "offset": "0xe7b3b8",
+        "fields": [
+          "target",
+          "rasterSpeed",
+          "smoothing",
+          "drawing",
+          "panel",
+          "ink",
+          "remoteInk",
+          "tracking",
+          "hiddenButton",
+          "earlierHide",
+          "enabledInkTools",
+          "annotationsVisible",
+          "onAnnotationsChanged",
+          "inkPlaybackObserver"
+        ]
+      },
+      {
+        "type": "Target",
+        "context": "DesktopControl.DesktopDrawingOverlay.Target",
+        "kind": "multi-payload enum",
+        "offset": "0xe7b470",
+        "fields": [
+          "display",
+          "window"
+        ]
+      },
+      {
+        "type": "DesktopInput",
+        "context": "DesktopControl.DesktopInput",
+        "kind": "class",
+        "offset": "0xe7b628",
+        "fields": [
+          "settings",
+          "displayBounds",
+          "didLeaveDisplay",
+          "heldDisplayCrossing",
+          "dragPeekSource",
+          "targetScreen",
+          "target",
+          "state",
+          "location",
+          "lastClick",
+          "executor",
+          "textInput",
+          "relativeMouseMethod",
+          "ioHIDMouse",
+          "postedEvents",
+          "symbolicHotKeysEnabled",
+          "performTask",
+          "drawingOverlay",
+          "inkOverlay",
+          "pointerPassthrough",
+          "pointerPresentation",
+          "pacing",
+          "recentCommands",
+          "issuedCommands",
+          "isCancelled",
+          "releasing",
+          "didStop"
+        ]
+      },
+      {
+        "type": "ReplyProgress",
+        "context": "DesktopControl.DesktopInput.ReplyProgress",
+        "kind": "class",
+        "offset": "0xe7b830",
+        "fields": [
+          "normalInkWidth",
+          "previewedInkPoints",
+          "sleepCredit",
+          "typingStarted",
+          "typingInWord",
+          "locatedPointer",
+          "refused",
+          "committedDisplaySwitch",
+          "dismissedAnnotation",
+          "steeringRevision",
+          "isCurrentSubmission",
+          "inputGuard",
+          "displayGeneration"
+        ]
+      },
+      {
+        "type": "InputScope",
+        "context": "DesktopControl.DesktopInput.InputScope",
+        "kind": "enum",
+        "offset": "0xe7b8dc",
+        "fields": [
+          "pointer",
+          "mouseButton",
+          "keyboard",
+          "drawing",
+          "passive"
+        ]
+      },
+      {
+        "type": "InputGuard",
+        "context": "DesktopControl.DesktopInput.InputGuard",
+        "kind": "struct",
+        "offset": "0xe7b950",
+        "fields": [
+          "capturedAt",
+          "accepts",
+          "allowsModifierReset",
+          "releaseForConflict",
+          "beginAction",
+          "endAction",
+          "requireFreshPicture",
+          "isUninterrupted"
+        ]
+      },
+      {
+        "type": "InkTool",
+        "context": "DesktopControl.InkTool",
+        "kind": "enum",
+        "offset": "0xe7bf44",
+        "fields": [
+          "pen",
+          "pen2",
+          "pen3",
+          "pen4",
+          "pen5",
+          "pen6",
+          "pen7",
+          "eraser",
+          "selection",
+          "bg",
+          "text1"
+        ]
+      },
+      {
+        "type": "Stroke",
+        "context": "DesktopControl.InkCommand.Stroke",
+        "kind": "struct",
+        "offset": "0xe7c040",
+        "fields": [
+          "tool",
+          "phase",
+          "text",
+          "instant",
+          "pictureSize",
+          "color",
+          "size",
+          "speed",
+          "points"
+        ]
+      },
+      {
+        "type": "InkMotion",
+        "context": "DesktopControl.InkMotion",
+        "kind": "class",
+        "offset": "0xe7c230",
+        "fields": [
+          "points",
+          "incomingTangent",
+          "position",
+          "samples",
+          "sampleIndex",
+          "lastFrame",
+          "link",
+          "callback",
+          "continuation",
+          "draw",
+          "pacing",
+          "queuedDistance",
+          "queuedDuration",
+          "speed",
+          "segmentSpeed",
+          "speedMultiplier",
+          "smoothing",
+          "sealed"
+        ]
+      },
+      {
+        "type": "InkPacing",
+        "context": "DesktopControl.InkPacing",
+        "kind": "class",
+        "offset": "0xe7c334",
+        "fields": [
+          "motions",
+          "lastFrame",
+          "deadline",
+          "speed",
+          "frameSpeed",
+          "budget",
+          "platter",
+          "recoveryFrames",
+          "recoveryWake"
+        ]
+      },
+      {
+        "type": "InkPlayback",
+        "context": "DesktopControl.InkPlayback",
+        "kind": "class",
+        "offset": "0xe7c5c4",
+        "fields": [
+          "view",
+          "speedMultiplier",
+          "smoothing",
+          "tools",
+          "previewing",
+          "enabledTools",
+          "textBackground",
+          "active",
+          "failure",
+          "onChange"
+        ]
+      },
+      {
+        "type": "InkTracking",
+        "context": "DesktopControl.InkTracking",
+        "kind": "class",
+        "offset": "0xe7c898",
+        "fields": [
+          "view",
+          "display",
+          "changed",
+          "poll",
+          "windows",
+          "windowPolling",
+          "pointerObservation",
+          "hoverWindowFrame",
+          "edgeInset",
+          "closeRegion",
+          "closeRegionFrame",
+          "originalCloseFrame",
+          "closeLink",
+          "shownAt",
+          "closePanel",
+          "passthrough",
+          "onHide"
+        ]
+      },
+      {
+        "type": "TaskStateCheckpoint",
+        "context": "SkydiveTransceiver.TaskStateCheckpoint",
+        "kind": "struct",
+        "offset": "0xe7e23c",
+        "fields": [
+          "revision",
+          "lastUpdateID"
+        ]
+      },
+      {
+        "type": "HistoryItem",
+        "context": "SkydiveTransceiver.HistoryItem",
+        "kind": "struct",
+        "offset": "0xe7e318",
+        "fields": [
+          "id",
+          "kind",
+          "taskIDs",
+          "created",
+          "expiresAt",
+          "revision",
+          "text",
+          "ciphertext",
+          "_attachments"
+        ]
+      },
+      {
+        "type": "HistoryAttachmentChunk",
+        "context": "SkydiveTransceiver.HistoryAttachmentChunk",
+        "kind": "struct",
+        "offset": "0xe7e590",
+        "fields": [
+          "transferID",
+          "attachmentID",
+          "index",
+          "count",
+          "data"
+        ]
+      },
+      {
+        "type": "HistoryAttachmentAssembler",
+        "context": "SkydiveTransceiver.HistoryAttachmentAssembler",
+        "kind": "struct",
+        "offset": "0xe7e61c",
+        "fields": [
+          "transferID",
+          "attachment",
+          "bytes",
+          "nextIndex",
+          "count"
+        ]
+      },
+      {
+        "type": "HistoryPageRequest",
+        "context": "SkydiveTransceiver.HistoryPageRequest",
+        "kind": "struct",
+        "offset": "0xe7e668",
+        "fields": [
+          "originRevision",
+          "pageIndex",
+          "stream"
+        ]
+      },
+      {
+        "type": "SkydiveAppBootstrap",
+        "context": "SkydiveTransceiver.SkydiveAppBootstrap",
+        "kind": "struct",
+        "offset": "0xe7e86c",
+        "fields": [
+          "model",
+          "messages",
+          "context",
+          "reasoningEffort",
+          "elapsedCredit",
+          "symbolicHotKeys",
+          "previews",
+          "canvases",
+          "ink",
+          "stateSnapshot",
+          "submissionID",
+          "history",
+          "stateCheckpoint",
+          "frameTelemetry",
+          "inspect",
+          "reserving"
+        ]
+      },
+      {
+        "type": "Transport",
+        "context": "SkydiveTransceiver.SkydiveAppBootstrap.Answer.Transport",
+        "kind": "struct",
+        "offset": "0xe7ea50",
+        "fields": [
+          "type",
+          "sdp"
+        ]
+      },
+      {
+        "type": "SkydiveAppEvent",
+        "context": "SkydiveTransceiver.SkydiveAppEvent",
+        "kind": "multi-payload enum",
+        "offset": "0xe7eae4",
+        "fields": [
+          "created",
+          "attachmentRequest",
+          "attachmentChunk",
+          "attachmentUnavailable",
+          "historyRequest",
+          "memoryUpdate",
+          "memoryUpdateChunk",
+          "accepted",
+          "commands",
+          "label",
+          "safetyStarted",
+          "safetyFinished",
+          "tool",
+          "inspectStarted",
+          "frameTelemetry",
+          "error",
+          "closed"
+        ]
+      },
+      {
+        "type": "SafetyOutcome",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.SafetyOutcome",
+        "kind": "enum",
+        "offset": "0xe7ebc0",
+        "fields": [
+          "allowed",
+          "blocked",
+          "cancelled",
+          "unavailable"
+        ]
+      },
+      {
+        "type": "CloseReason",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.CloseReason",
+        "kind": "enum",
+        "offset": "0xe7ec00",
+        "fields": [
+          "clientClosed",
+          "expired",
+          "protocolError",
+          "serverClosed"
+        ]
+      },
+      {
+        "type": "FrameTokenTotals",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.FrameTokenTotals",
+        "kind": "struct",
+        "offset": "0xe7ec40",
+        "fields": [
+          "inputTokens",
+          "outputTokens"
+        ]
+      },
+      {
+        "type": "FrameTelemetry",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.FrameTelemetry",
+        "kind": "struct",
+        "offset": "0xe7ec68",
+        "fields": [
+          "eventID",
+          "frameID",
+          "inputVideoCaptureNTPMilliseconds",
+          "metrics",
+          "frameTokenTotals"
+        ]
+      },
+      {
+        "type": "Metrics",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.FrameTelemetry.Metrics",
+        "kind": "struct",
+        "offset": "0xe7ecb4",
+        "fields": [
+          "service",
+          "engine"
+        ]
+      },
+      {
+        "type": "Update",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Update",
+        "kind": "struct",
+        "offset": "0xe7ecdc",
+        "fields": [
+          "op",
+          "id",
+          "inputVideoCaptureNTPMilliseconds",
+          "command",
+          "preview",
+          "beginsTyping",
+          "append",
+          "inkPreview",
+          "points"
+        ]
+      },
+      {
+        "type": "Operation",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Update.Operation",
+        "kind": "enum",
+        "offset": "0xe7ed58",
+        "fields": [
+          "begin",
+          "delta",
+          "ready",
+          "cancelled"
+        ]
+      },
+      {
+        "type": "Placement",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Placement",
+        "kind": "struct",
+        "offset": "0xe7ed98",
+        "fields": [
+          "at",
+          "style"
+        ]
+      },
+      {
+        "type": "Ink",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Ink",
+        "kind": "struct",
+        "offset": "0xe7edc0",
+        "fields": [
+          "tool",
+          "gesture",
+          "color",
+          "size",
+          "speed",
+          "points",
+          "text"
+        ]
+      },
+      {
+        "type": "Command",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Command",
+        "kind": "struct",
+        "offset": "0xe7ee24",
+        "fields": [
+          "body",
+          "kind",
+          "ink",
+          "waitTimestamp"
+        ]
+      },
+      {
+        "type": "Kind",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Command.Kind",
+        "kind": "enum",
+        "offset": "0xe7ee64",
+        "fields": [
+          "move",
+          "click",
+          "drag",
+          "scroll",
+          "press",
+          "hold",
+          "hotkey",
+          "text",
+          "sleep",
+          "wait",
+          "stop",
+          "hangup",
+          "release",
+          "inspect",
+          "box",
+          "fill",
+          "rect",
+          "line",
+          "platter",
+          "circle",
+          "arc",
+          "polyline",
+          "label",
+          "canvas",
+          "ink",
+          "angle",
+          "confirm",
+          "cancelConfirmation",
+          "canvasList",
+          "clearAnnotations",
+          "activate",
+          "dismiss",
+          "finish"
+        ]
+      },
+      {
+        "type": "RejectedReply",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.RejectedReply",
+        "kind": "struct",
+        "offset": "0xe7f000",
+        "fields": [
+          "reason",
+          "eventType"
+        ]
+      },
+      {
+        "type": "Style",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Style",
+        "kind": "struct",
+        "offset": "0xe7f028",
+        "fields": [
+          "fill",
+          "stroke",
+          "color",
+          "width",
+          "textStyle"
+        ]
+      },
+      {
+        "type": "Point",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Point",
+        "kind": "struct",
+        "offset": "0xe7f074",
+        "fields": [
+          "x",
+          "y"
+        ]
+      },
+      {
+        "type": "Tool",
+        "context": "Tool",
+        "kind": "enum",
+        "offset": "0xe7f09c",
+        "fields": [
+          "pen",
+          "pen2",
+          "pen3",
+          "pen4",
+          "pen5",
+          "pen6",
+          "pen7",
+          "bg",
+          "eraser",
+          "selection",
+          "text1"
+        ]
+      },
+      {
+        "type": "Gesture",
+        "context": "Gesture",
+        "kind": "enum",
+        "offset": "0xe7f130",
+        "fields": [
+          "stroke",
+          "hold",
+          "lift",
+          "move",
+          "down",
+          "on",
+          "off",
+          "copy",
+          "cut",
+          "paste"
+        ]
+      },
+      {
+        "type": "CodingKeys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Style.CodingKeys",
+        "kind": "enum",
+        "offset": "0xe7f1b8",
+        "fields": [
+          "fill",
+          "stroke",
+          "color",
+          "width",
+          "textStyle"
+        ]
+      },
+      {
+        "type": "Keys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Command.Keys",
+        "kind": "enum",
+        "offset": "0xe7f204",
+        "fields": [
+          "type",
+          "x",
+          "y",
+          "absolute",
+          "relative",
+          "button",
+          "dy",
+          "dx",
+          "key",
+          "character",
+          "name",
+          "text",
+          "ms",
+          "from",
+          "to",
+          "center",
+          "radius",
+          "points",
+          "at",
+          "origin",
+          "size",
+          "title",
+          "style",
+          "degrees",
+          "timestamp",
+          "action",
+          "drawingID",
+          "canvasID",
+          "start",
+          "end",
+          "taskID"
+        ]
+      },
+      {
+        "type": "Keys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Update.Keys",
+        "kind": "enum",
+        "offset": "0xe7f414",
+        "fields": [
+          "op",
+          "command",
+          "preview",
+          "append",
+          "field",
+          "commandType",
+          "id",
+          "inputVideoCaptureNTPMilliseconds"
+        ]
+      },
+      {
+        "type": "Keys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Keys",
+        "kind": "enum",
+        "offset": "0xe7f520",
+        "fields": [
+          "history",
+          "windowIndex",
+          "type",
+          "session",
+          "id",
+          "updates",
+          "title",
+          "outcome",
+          "explanation",
+          "error",
+          "code",
+          "message",
+          "reason",
+          "delivery",
+          "clientEventID",
+          "batch",
+          "update",
+          "chunk",
+          "stateRevision",
+          "submissionID",
+          "labelID",
+          "checkID",
+          "callID",
+          "frameTokenTotals",
+          "inputVideoCaptureNTPMilliseconds"
+        ]
+      },
+      {
+        "type": "HistoryDeferredTasks",
+        "context": "SkydiveTransceiver.HistoryDeferredTasks",
+        "kind": "struct",
+        "offset": "0xe7f65c",
+        "fields": [
+          "ids",
+          "visibleCount",
+          "submissionIDs",
+          "wireBytes"
+        ]
+      },
+      {
+        "type": "HistoryDeferredFiles",
+        "context": "SkydiveTransceiver.HistoryDeferredFiles",
+        "kind": "struct",
+        "offset": "0xe7f69c",
+        "fields": [
+          "taskID",
+          "count",
+          "wireBytes"
+        ]
+      },
+      {
+        "type": "TaskStateSnapshot",
+        "context": "SkydiveTransceiver.TaskStateSnapshot",
+        "kind": "struct",
+        "offset": "0xe7f6d0",
+        "fields": [
+          "version",
+          "revision",
+          "lastUpdateID",
+          "nextTaskID",
+          "tasks",
+          "files",
+          "deferredTasks",
+          "_items",
+          "_deferredFiles"
+        ]
+      },
+      {
+        "type": "TaskStateFile",
+        "context": "SkydiveTransceiver.TaskStateFile",
+        "kind": "struct",
+        "offset": "0xe7f860",
+        "fields": [
+          "id",
+          "ownerTaskID",
+          "revision",
+          "ciphertext",
+          "referencedTaskIDs",
+          "_referencedItemIDs"
+        ]
+      },
+      {
+        "type": "TaskStateMutationAssembler",
+        "context": "SkydiveTransceiver.TaskStateMutationAssembler",
+        "kind": "struct",
+        "offset": "0xe7f980",
+        "fields": [
+          "updateID",
+          "count",
+          "nextIndex",
+          "bytes"
+        ]
+      },
+      {
+        "type": "CodingKeys",
+        "context": "SkydiveTransceiver.TaskStateMutation.CodingKeys",
+        "kind": "enum",
+        "offset": "0xe7fbc0",
+        "fields": [
+          "updateID",
+          "baseRevision",
+          "originEventID",
+          "nextTaskID",
+          "upsertTasks",
+          "deleteTaskIDs",
+          "upsertFiles",
+          "deleteFileIDs",
+          "upsertItems",
+          "deleteItemIDs"
+        ]
+      },
+      {
+        "type": "CommandCompletionTiming",
+        "context": "SkydiveTransceiver.CommandCompletionTiming",
+        "kind": "struct",
+        "offset": "0xe7fd48",
+        "fields": [
+          "readyToStartMilliseconds",
+          "executionMilliseconds",
+          "readyAt",
+          "observedAt"
+        ]
+      },
+      {
+        "type": "CommandTiming",
+        "context": "CommandTiming",
+        "kind": "struct",
+        "offset": "0xe7fd88",
+        "fields": [
+          "command_id",
+          "input_video_capture_ntp_ms",
+          "capture_to_ready_ms",
+          "ready_to_start_ms",
+          "execution_ms"
+        ]
+      },
+      {
+        "type": "ExternalScreenFrame",
+        "context": "SkydiveTransceiver.ExternalScreenFrame",
+        "kind": "7",
+        "offset": "0xe8033c",
+        "fields": [
+          "pixels",
+          "sei",
+          "forceKeyFrame",
+          "displayGeneration",
+          "onEncoded"
+        ]
+      },
+      {
+        "type": "ExternalScreenEncoder",
+        "context": "SkydiveTransceiver.ExternalScreenEncoder",
+        "kind": "7",
+        "offset": "0xe803cc",
+        "fields": [
+          "keyframes",
+          "configuration",
+          "displayGeneration",
+          "preparedSettings"
+        ]
+      },
+      {
+        "type": "FrameMetadata",
+        "context": "FrameMetadata",
+        "kind": "7",
+        "offset": "0xe8041c",
+        "fields": [
+          "sei",
+          "keyframeRequest",
+          "onEncoded"
+        ]
+      },
+      {
+        "type": "Outbound",
+        "context": "StatisticsCounters.Outbound",
+        "kind": "struct",
+        "offset": "0xe806d4",
+        "fields": [
+          "packets",
+          "retransmittedPackets",
+          "bytes",
+          "targetBitrate",
+          "totalSendDelay"
+        ]
+      },
+      {
+        "type": "EncodedFrame",
+        "context": "SkydiveTransceiver.TransceiverPeer.EncodedFrame",
+        "kind": "struct",
+        "offset": "0xe80a6c",
+        "fields": [
+          "data",
+          "width",
+          "height",
+          "keyFrame",
+          "acceptedAt"
+        ]
+      }
+    ],
+    "schema": {
+      "state": {
+        "offset": "0xeb3d10",
+        "columns": [
+          "singleton",
+          "revision",
+          "last_update_id",
+          "last_digest",
+          "writer_epoch",
+          "next_task_id",
+          "import_id",
+          "import_started",
+          "last_receipt_id",
+          "last_receipt_revision"
+        ]
+      },
+      "pending": {
+        "offset": "0xeb3ec5",
+        "columns": [
+          "sequence",
+          "id",
+          "kind",
+          "payload",
+          "accepted"
+        ]
+      },
+      "tasks": {
+        "offset": "0xeb3f68",
+        "columns": [
+          "id",
+          "record",
+          "wire_bytes"
+        ]
+      },
+      "files": {
+        "offset": "0xeb3fe1",
+        "columns": [
+          "id",
+          "owner_task_id",
+          "revision",
+          "ciphertext",
+          "wire_bytes"
+        ]
+      },
+      "file_task_refs": {
+        "offset": "0xeb40f8",
+        "columns": [
+          "file_id",
+          "task_id"
+        ]
+      },
+      "history_items": {
+        "offset": "0xeb427a",
+        "columns": [
+          "id",
+          "kind",
+          "created",
+          "expires_at",
+          "revision",
+          "record"
+        ]
+      },
+      "file_item_refs": {
+        "offset": "0xeb43c5",
+        "columns": [
+          "file_id",
+          "item_id"
+        ]
+      },
+      "history_blobs": {
+        "offset": "0xeb44e6",
+        "columns": [
+          "id",
+          "item_id",
+          "media_type",
+          "byte_count",
+          "sealed"
+        ]
+      },
+      "history_session": {
+        "offset": "0xeb463a",
+        "columns": [
+          "singleton",
+          "number",
+          "id",
+          "confirmed",
+          "activity",
+          "writer_pid",
+          "writer_process"
+        ]
+      }
+    },
+    "substring_offsets": {
+      "media": {
+        "video_queue_to_send_ms": "0xea7f50",
+        "offer_to_data_channel_open_ms": "0xea86b0",
+        "input_video_capture_ntp_ms": "0xe9ae10",
+        "webrtc_frame_timestamp_ns": "0xea8800"
+      },
+      "observation": {
+        "input_frame_received_ts": "0xea85b0",
+        "input_frame_enqueued_ts": "0xea85d0",
+        "polling_for_input_frame_ms": "0xea8670",
+        "wait_to_inject_ms": "0xea7ef0",
+        "input_prepare_ms": "0xea7f10",
+        "input_frame_injected_ts": "0xea85f0",
+        "n_input_embeddings": "0xea8690",
+        "frame_completed_ts": "0xea8610"
+      },
+      "timing": {
+        "capture_to_first_accepted_token_ms": "0xea8720",
+        "first_action_dispatch_ms": "0xd90fd0",
+        "execution_ms": "0xe9ae62",
+        "speech_to_first_action_ms": "0xd90f7a",
+        "submit_to_first_action_ms": "0xd90f1d"
+      },
+      "control": {
+        "computer.commands": "0xea83d0",
+        "computer.command.results": "0xea8470",
+        "computer.input.nack": "0xea9420",
+        "computer.inspect.started": "0xea84b0",
+        "inspection_pending": "0xea9370",
+        "inspection_timeout": "0xea9440"
+      },
+      "continuity": {
+        "task.activate": "0xecc11f",
+        "task.finish": "0xecc13a",
+        "task.dismiss": "0xecc12d",
+        "memory.history.request": "0xecc190",
+        "memory.history.page": "0xecb8f0",
+        "memory.attachment.request": "0xecb860",
+        "memory.attachment.chunk": "0xecb8a0",
+        "compaction_count": "0xd914b8"
+      },
+      "geometry": {
+        "display_points_per_pixel": "0xec8430",
+        "window_frame_screen_points": "0xec8620"
+      },
+      "diagnostics": {
+        "Skipped command without a current display picture.": "0xeaf820",
+        "Keyboard focus changed during model input.": "0xeb51d0",
+        "Released held input while waiting for a new display frame.": "0xeb1a50",
+        "Annotation changed. Check a fresh picture before clicking.": "0xec8750",
+        "Drawing sizes use picture pixels, the same units as click coordinates.": "0xec9650",
+        "Display IDs in thumbnail order (left,top,right,bottom in desktop points):": "0xea7b20",
+        "Remote video exceeded the model queue.": "0xea6010",
+        "The remote supports H.264 or H.265.": "0xead300",
+        "Input tokens reported by inference across completed frames.": "0xea8f00",
+        "Skipped Skydive command: stale input context.": "0xeaf930",
+        "The model has fallen too far behind the video. Disconnect and reconnect.": "0xea5fc0",
+        "Cannot negotiate Opus and H.264.": "0xecd1f0",
+        "ScreenCaptureKit could not identify Skydive to hide its windows.": "0xea63d0"
+      },
+      "execution_and_storage": {
+        "Overlapping typing command.": "0xeaf8d0",
+        "Command before typing completed.": "0xeaf860",
+        "Expected Skydive command batch ": "0xea9400",
+        "batch_seq": "0xecc4f2",
+        "review_cancelled": "0xea9350",
+        "Could not acquire keyboard focus for Secure Input:": "0xeb5310",
+        "macOS did not transfer keyboard focus to Skydive.": "0xeb5350",
+        "cgEventPointerLock": "0xe98dd0",
+        "ioHIDPostEvent": "0xe98de3",
+        "ioHIDManager": "0xe98df2",
+        "PRAGMA journal_mode=WAL": "0xeae180",
+        "CREATE TABLE IF NOT EXISTS rtc_reservation": "0xeb3ba0"
+      },
+      "transport_and_context": {
+        "WebRTC-ForceDtls13/Enabled/WebRTC-Sctp-Snap/Enabled/WebRTC-IceHandshakeDtls/Enabled/WebRTC-ProbingScreenshareBwe/2.0,2875,80,40,-60,3/WebRTC-Pacer-PadInSilence/Enabled/WebRTC-Bwe-ProbingBehavior/min_packet_size:0/": "0xecd220",
+        "window_index": "0xecc48b",
+        "{\"type\":\"audio_clear\"}": "0xecced0"
+      }
+    }
+  },
+  "later": {
+    "sha256": "1d88c39b3933e46e785f795099e91bcd0ac0dd39a18489d3a60d681844266493",
+    "resolved": 1838,
+    "selected": [
+      {
+        "type": "SkydiveStatsig",
+        "context": "Skydive.SkydiveStatsig",
+        "kind": "struct",
+        "offset": "0xe6fbc4",
+        "fields": [
+          "fpsCap",
+          "modelSpeeds",
+          "instantTyping",
+          "recordingsAllowed",
+          "reconnectReasons",
+          "transceiverPrompt",
+          "onboardingPractice",
+          "engines",
+          "prompt",
+          "refresh"
+        ]
+      },
+      {
+        "type": "PictureMode",
+        "context": "PictureMode",
+        "kind": "enum",
+        "offset": "0xe7022c",
+        "fields": [
+          "live",
+          "warmupIdle",
+          "warmupRequested",
+          "warmupEncoding",
+          "warmupSent"
+        ]
+      },
+      {
+        "type": "FrameDisplay",
+        "context": "Skydive.DesktopVideo.FrameDisplay",
+        "kind": "struct",
+        "offset": "0xe70278",
+        "fields": [
+          "dimensions",
+          "pictureWidths",
+          "inspection",
+          "target",
+          "cutoff"
+        ]
+      },
+      {
+        "type": "LocalDisplayCapture",
+        "context": "LocalDisplayCapture",
+        "kind": "struct",
+        "offset": "0xe702c4",
+        "fields": [
+          "target",
+          "filter",
+          "configuration",
+          "activeSize",
+          "frameSize",
+          "cursor",
+          "padding",
+          "composition",
+          "thumbnails"
+        ]
+      },
+      {
+        "type": "ThumbnailBatch",
+        "context": "Skydive.ThumbnailBatch",
+        "kind": "struct",
+        "offset": "0xe70340",
+        "fields": [
+          "settings",
+          "startedAt",
+          "images",
+          "tiles",
+          "completeness"
+        ]
+      },
+      {
+        "type": "Display",
+        "context": "Skydive.LocalDisplaySelection.Display",
+        "kind": "struct",
+        "offset": "0xe7041c",
+        "fields": [
+          "uuid",
+          "id",
+          "bounds",
+          "pixels",
+          "rotation"
+        ]
+      },
+      {
+        "type": "InspectionLayout",
+        "context": "Skydive.InspectionLayout",
+        "kind": "struct",
+        "offset": "0xe706a0",
+        "fields": [
+          "activeSize",
+          "multiDisplay"
+        ]
+      },
+      {
+        "type": "MultiDisplayComposition",
+        "context": "Skydive.MultiDisplayComposition",
+        "kind": "struct",
+        "offset": "0xe706c8",
+        "fields": [
+          "bounds",
+          "activeFrame",
+          "activeIndex",
+          "tiles",
+          "placeholder",
+          "background",
+          "outlinedBackgrounds",
+          "renderer",
+          "colorMatrix"
+        ]
+      },
+      {
+        "type": "KeyboardFocus",
+        "context": "KeyboardFocus",
+        "kind": "enum",
+        "offset": "0xe744f4",
+        "fields": [
+          "native",
+          "virtual"
+        ]
+      },
+      {
+        "type": "UserInputInterruption",
+        "context": "Skydive.UserInputInterruption",
+        "kind": "class",
+        "offset": "0xe747d0",
+        "fields": [
+          "state",
+          "cleanup",
+          "changes",
+          "hasConflictingHold",
+          "physicalModifierFlags"
+        ]
+      },
+      {
+        "type": "State",
+        "context": "State",
+        "kind": "struct",
+        "offset": "0xe7481c",
+        "fields": [
+          "revision",
+          "boundaries",
+          "acknowledgedNackTimes",
+          "pressedButtons",
+          "activeScope",
+          "pointerUnavailable",
+          "pictureRequiredAfter",
+          "cleaningUp"
+        ]
+      },
+      {
+        "type": "Activity",
+        "context": "Skydive.UserInputInterruption.Activity",
+        "kind": "enum",
+        "offset": "0xe7488c",
+        "fields": [
+          "pointer",
+          "keyboard",
+          "click"
+        ]
+      },
+      {
+        "type": "Observation",
+        "context": "Skydive.UserInputInterruption.Observation",
+        "kind": "struct",
+        "offset": "0xe748c0",
+        "fields": [
+          "revision",
+          "capturedAt",
+          "nack",
+          "advertisedNackTimes"
+        ]
+      },
+      {
+        "type": "Boundary",
+        "context": "Boundary",
+        "kind": "struct",
+        "offset": "0xe74900",
+        "fields": [
+          "revision",
+          "latest",
+          "resumeAfter",
+          "began"
+        ]
+      },
+      {
+        "type": "FrameKey",
+        "context": "Skydive.AVASTiming.FrameKey",
+        "kind": "struct",
+        "offset": "0xe74990",
+        "fields": [
+          "session",
+          "capture"
+        ]
+      },
+      {
+        "type": "Stage",
+        "context": "Skydive.AVASTiming.Stage",
+        "kind": "enum",
+        "offset": "0xe74a98",
+        "fields": [
+          "submitToReady",
+          "submitToAccepted",
+          "acceptedToReady",
+          "captureToReady",
+          "readyToStart",
+          "execution",
+          "videoQueueToSend",
+          "sendToFirstToken",
+          "inputPreparation",
+          "waitToInject",
+          "firstToken",
+          "betweenTokens"
+        ]
+      },
+      {
+        "type": "ContextWindowHistory",
+        "context": "Skydive.ContextWindowHistory",
+        "kind": "class",
+        "offset": "0xe74b88",
+        "fields": [
+          "_wireOwner",
+          "_current",
+          "_previous",
+          "_pendingReset",
+          "_$observationRegistrar"
+        ]
+      },
+      {
+        "type": "TransceiverAudioSpan",
+        "context": "Skydive.TransceiverAudioSpan",
+        "kind": "struct",
+        "offset": "0xe75080",
+        "fields": [
+          "time",
+          "eventMode",
+          "consumedAt",
+          "samples",
+          "buffers"
+        ]
+      },
+      {
+        "type": "SkydiveAppSession",
+        "context": "Skydive.SkydiveAppSession",
+        "kind": "class",
+        "offset": "0xe75a74",
+        "fields": [
+          "inspection",
+          "inspectionDeadlines",
+          "latestCapture",
+          "lastInspectionCapture",
+          "queues",
+          "submissionLookups",
+          "nextBatch",
+          "terminalCommands",
+          "pendingInput",
+          "pendingReview",
+          "needsUserPicture",
+          "steeringRevision",
+          "taskRevision",
+          "stateEpoch",
+          "memoryUpdates",
+          "pendingAttachments",
+          "historyArchive",
+          "historyID",
+          "inFlightSubmission",
+          "submissions",
+          "timingSessionID",
+          "submissionTiming",
+          "stopped",
+          "frameSubmissionFence",
+          "recentPictures",
+          "retiredPictureNTP",
+          "captureAfter",
+          "annotationDismissal",
+          "userInput",
+          "input",
+          "write",
+          "sendHistoryChunk",
+          "bufferedBytes",
+          "bufferChanges"
+        ]
+      },
+      {
+        "type": "Inspection",
+        "context": "Skydive.SkydiveAppSession.Inspection",
+        "kind": "struct",
+        "offset": "0xe75c1c",
+        "fields": [
+          "id",
+          "display",
+          "source",
+          "started",
+          "submitted"
+        ]
+      },
+      {
+        "type": "Picture",
+        "context": "Skydive.SkydiveAppSession.Picture",
+        "kind": "struct",
+        "offset": "0xe75cc4",
+        "fields": [
+          "ntp",
+          "observation",
+          "inspection"
+        ]
+      },
+      {
+        "type": "OnboardingDockLayout",
+        "context": "Skydive.OnboardingDockLayout",
+        "kind": "struct",
+        "offset": "0xe7658c",
+        "fields": [
+          "scale",
+          "sizes",
+          "bounds",
+          "frames",
+          "separator",
+          "magnified",
+          "hovered",
+          "trackingBounds"
+        ]
+      },
+      {
+        "type": "LocalAnnotationBoard",
+        "context": "Skydive.LocalAnnotationBoard",
+        "kind": "struct",
+        "offset": "0xe77e28",
+        "fields": [
+          "displayUUID",
+          "ink"
+        ]
+      },
+      {
+        "type": "AppEventQueues",
+        "context": "Skydive.AppEventQueues",
+        "kind": "class",
+        "offset": "0xe77e50",
+        "fields": [
+          "actions",
+          "writes",
+          "queuedCommands",
+          "typing",
+          "deferred",
+          "saving"
+        ]
+      },
+      {
+        "type": "Action",
+        "context": "Skydive.AppEventQueues.Action",
+        "kind": "struct",
+        "offset": "0xe77ea8",
+        "fields": [
+          "update",
+          "receivedAt",
+          "display",
+          "steering",
+          "observation",
+          "stopGate",
+          "timingEntry"
+        ]
+      },
+      {
+        "type": "Write",
+        "context": "Skydive.AppEventQueues.Write",
+        "kind": "multi-payload enum",
+        "offset": "0xe77f0c",
+        "fields": [
+          "memory",
+          "assemble",
+          "attachment",
+          "accepted",
+          "rejected",
+          "submit"
+        ]
+      },
+      {
+        "type": "InkPreview",
+        "context": "InkPreview",
+        "kind": "struct",
+        "offset": "0xe77f80",
+        "fields": [
+          "id",
+          "picture",
+          "progress",
+          "ink"
+        ]
+      },
+      {
+        "type": "Preview",
+        "context": "Preview",
+        "kind": "struct",
+        "offset": "0xe77fc0",
+        "fields": [
+          "id",
+          "placement",
+          "captureNTP",
+          "text"
+        ]
+      },
+      {
+        "type": "LiveTyping",
+        "context": "LiveTyping",
+        "kind": "struct",
+        "offset": "0xe78000",
+        "fields": [
+          "begin",
+          "isCurrent",
+          "progress",
+          "literal",
+          "sentBytes",
+          "firstAction",
+          "interrupted"
+        ]
+      },
+      {
+        "type": "PrimaryHistoryRestore",
+        "context": "Skydive.PrimaryHistoryRestore",
+        "kind": "enum",
+        "offset": "0xe78064",
+        "fields": [
+          "checkpoint",
+          "pagedTasks",
+          "pagedWithSequence",
+          "paged",
+          "complete"
+        ]
+      },
+      {
+        "type": "PendingAppAttachments",
+        "context": "Skydive.PendingAppAttachments",
+        "kind": "class",
+        "offset": "0xe780b0",
+        "fields": [
+          "update",
+          "remaining",
+          "assembler",
+          "request",
+          "bytes"
+        ]
+      },
+      {
+        "type": "Curve",
+        "context": "Skydive.PointerAccelerationProfile.Curve",
+        "kind": "multi-payload enum",
+        "offset": "0xe79ac0",
+        "fields": [
+          "table",
+          "linear",
+          "parametric"
+        ]
+      },
+      {
+        "type": "Snapshot",
+        "context": "Skydive.PointerState.Snapshot",
+        "kind": "struct",
+        "offset": "0xe79c7c",
+        "fields": [
+          "generation",
+          "display",
+          "treatment",
+          "modelAngle",
+          "userPosition",
+          "physicalMove",
+          "modelPosition",
+          "modelMouseAction",
+          "ownsCursor",
+          "awaitingFirstEvent",
+          "heldButtons",
+          "modelHidden",
+          "virtualInput",
+          "followsDisplays"
+        ]
+      },
+      {
+        "type": "Kind",
+        "context": "Skydive.CursorSample.Kind",
+        "kind": "enum",
+        "offset": "0xe79db4",
+        "fields": [
+          "move",
+          "down",
+          "drag",
+          "up"
+        ]
+      },
+      {
+        "type": "InputScope",
+        "context": "Skydive.VirtualInputRouter.InputScope",
+        "kind": "enum",
+        "offset": "0xe7bc58",
+        "fields": [
+          "desktop",
+          "absoluteMove",
+          "composer",
+          "virtualInput",
+          "nativeMenu"
+        ]
+      },
+      {
+        "type": "KeyboardTaps",
+        "context": "Skydive.PhysicalInputMonitor.KeyboardTaps",
+        "kind": "struct",
+        "offset": "0xe7ccb8",
+        "fields": [
+          "generation",
+          "observer",
+          "capture"
+        ]
+      },
+      {
+        "type": "ScreenVideoEncoder",
+        "context": "DesktopCapture.ScreenVideoEncoder",
+        "kind": "class",
+        "offset": "0xe81544",
+        "fields": [
+          "codec",
+          "fps",
+          "width",
+          "height",
+          "quality",
+          "renderer",
+          "compression",
+          "mode"
+        ]
+      },
+      {
+        "type": "ClickPacing",
+        "context": "DesktopControl.ClickPacing",
+        "kind": "class",
+        "offset": "0xe86b1c",
+        "fields": [
+          "present",
+          "review",
+          "monitor"
+        ]
+      },
+      {
+        "type": "Phase",
+        "context": "DesktopControl.ClickPacing.Phase",
+        "kind": "enum",
+        "offset": "0xe86b50",
+        "fields": [
+          "reviewing",
+          "elapsed",
+          "continued"
+        ]
+      },
+      {
+        "type": "Review",
+        "context": "Review",
+        "kind": "struct",
+        "offset": "0xe86b84",
+        "fields": [
+          "point",
+          "command",
+          "deadline",
+          "isCurrent",
+          "requestPicture",
+          "dismiss",
+          "phase"
+        ]
+      },
+      {
+        "type": "LocalCommandExecutor",
+        "context": "DesktopControl.LocalCommandExecutor",
+        "kind": "class",
+        "offset": "0xe86c14",
+        "fields": [
+          "isLocal",
+          "preflight",
+          "isSetUp",
+          "read",
+          "send",
+          "sendKeyboard",
+          "symbolicShortcut"
+        ]
+      },
+      {
+        "type": "CursorSpeed",
+        "context": "DesktopControl.CursorSpeed",
+        "kind": "enum",
+        "offset": "0xe86c78",
+        "fields": [
+          "deliberate",
+          "balanced",
+          "fast"
+        ]
+      },
+      {
+        "type": "DesktopActionKind",
+        "context": "DesktopControl.DesktopActionKind",
+        "kind": "enum",
+        "offset": "0xe86cac",
+        "fields": [
+          "move",
+          "scroll",
+          "click",
+          "drag",
+          "key",
+          "text",
+          "drawing"
+        ]
+      },
+      {
+        "type": "DesktopAction",
+        "context": "DesktopControl.DesktopAction",
+        "kind": "enum",
+        "offset": "0xe86d10",
+        "fields": [
+          "move",
+          "pointerAngle",
+          "scroll",
+          "click",
+          "confirm",
+          "drag",
+          "press",
+          "hold",
+          "symbolicHotKey",
+          "text",
+          "ink",
+          "task",
+          "legacyTask",
+          "sleep",
+          "wait",
+          "cancelConfirmation",
+          "release",
+          "clearAnnotations",
+          "legacyStop"
+        ]
+      },
+      {
+        "type": "Canvas",
+        "context": "DesktopControl.DesktopCanvasWindows.Canvas",
+        "kind": "7",
+        "offset": "0xe86e30",
+        "fields": [
+          "id",
+          "window",
+          "isOpen",
+          "owner",
+          "drawing"
+        ]
+      },
+      {
+        "type": "DesktopDrawing",
+        "context": "DesktopControl.DesktopDrawing",
+        "kind": "struct",
+        "offset": "0xe86ec0",
+        "fields": [
+          "kind",
+          "points",
+          "color",
+          "fillColor",
+          "strokeColor",
+          "width",
+          "radius",
+          "startAngle",
+          "sweep",
+          "id",
+          "text",
+          "fontSize",
+          "fontName",
+          "textStyle",
+          "emphasized",
+          "pictureSize"
+        ]
+      },
+      {
+        "type": "Kind",
+        "context": "DesktopControl.DesktopDrawing.Kind",
+        "kind": "enum",
+        "offset": "0xe86f90",
+        "fields": [
+          "box",
+          "fill",
+          "rect",
+          "line",
+          "circle",
+          "arc",
+          "polyline",
+          "label",
+          "platter"
+        ]
+      },
+      {
+        "type": "DesktopDrawingOverlay",
+        "context": "DesktopControl.DesktopDrawingOverlay",
+        "kind": "7",
+        "offset": "0xe87098",
+        "fields": [
+          "target",
+          "rasterSpeed",
+          "smoothing",
+          "drawing",
+          "panel",
+          "ink",
+          "remoteInk",
+          "tracking",
+          "hiddenButton",
+          "earlierHide",
+          "enabledInkTools",
+          "annotationsVisible",
+          "onAnnotationsChanged",
+          "inkPlaybackObserver"
+        ]
+      },
+      {
+        "type": "Target",
+        "context": "DesktopControl.DesktopDrawingOverlay.Target",
+        "kind": "multi-payload enum",
+        "offset": "0xe87150",
+        "fields": [
+          "display",
+          "window"
+        ]
+      },
+      {
+        "type": "DesktopInput",
+        "context": "DesktopControl.DesktopInput",
+        "kind": "class",
+        "offset": "0xe87308",
+        "fields": [
+          "settings",
+          "displayBounds",
+          "didLeaveDisplay",
+          "heldDisplayCrossing",
+          "dragPeekSource",
+          "targetScreen",
+          "target",
+          "state",
+          "location",
+          "lastClick",
+          "executor",
+          "textInput",
+          "relativeMouseMethod",
+          "ioHIDMouse",
+          "postedEvents",
+          "symbolicHotKeysEnabled",
+          "performTask",
+          "drawingOverlay",
+          "inkOverlay",
+          "pointerPassthrough",
+          "pointerPresentation",
+          "pacing",
+          "recentCommands",
+          "issuedCommands",
+          "isCancelled",
+          "releasing",
+          "didStop"
+        ]
+      },
+      {
+        "type": "ReplyProgress",
+        "context": "DesktopControl.DesktopInput.ReplyProgress",
+        "kind": "class",
+        "offset": "0xe87510",
+        "fields": [
+          "normalInkWidth",
+          "previewedInkPoints",
+          "sleepCredit",
+          "typingStarted",
+          "typingInWord",
+          "locatedPointer",
+          "refused",
+          "committedDisplaySwitch",
+          "dismissedAnnotation",
+          "steeringRevision",
+          "isCurrentSubmission",
+          "inputGuard",
+          "displayGeneration"
+        ]
+      },
+      {
+        "type": "InputScope",
+        "context": "DesktopControl.DesktopInput.InputScope",
+        "kind": "enum",
+        "offset": "0xe875bc",
+        "fields": [
+          "pointer",
+          "mouseButton",
+          "keyboard",
+          "drawing",
+          "passive"
+        ]
+      },
+      {
+        "type": "InputGuard",
+        "context": "DesktopControl.DesktopInput.InputGuard",
+        "kind": "struct",
+        "offset": "0xe87630",
+        "fields": [
+          "capturedAt",
+          "accepts",
+          "allowsModifierReset",
+          "releaseForConflict",
+          "beginAction",
+          "endAction",
+          "requireFreshPicture",
+          "isUninterrupted"
+        ]
+      },
+      {
+        "type": "InkTool",
+        "context": "DesktopControl.InkTool",
+        "kind": "enum",
+        "offset": "0xe87c24",
+        "fields": [
+          "pen",
+          "pen2",
+          "pen3",
+          "pen4",
+          "pen5",
+          "pen6",
+          "pen7",
+          "eraser",
+          "selection",
+          "bg",
+          "text1"
+        ]
+      },
+      {
+        "type": "Stroke",
+        "context": "DesktopControl.InkCommand.Stroke",
+        "kind": "struct",
+        "offset": "0xe87d20",
+        "fields": [
+          "tool",
+          "phase",
+          "text",
+          "instant",
+          "pictureSize",
+          "color",
+          "size",
+          "speed",
+          "points"
+        ]
+      },
+      {
+        "type": "InkMotion",
+        "context": "DesktopControl.InkMotion",
+        "kind": "class",
+        "offset": "0xe87f10",
+        "fields": [
+          "points",
+          "incomingTangent",
+          "position",
+          "samples",
+          "sampleIndex",
+          "lastFrame",
+          "link",
+          "callback",
+          "continuation",
+          "draw",
+          "pacing",
+          "queuedDistance",
+          "queuedDuration",
+          "speed",
+          "segmentSpeed",
+          "speedMultiplier",
+          "smoothing",
+          "sealed"
+        ]
+      },
+      {
+        "type": "InkPacing",
+        "context": "DesktopControl.InkPacing",
+        "kind": "class",
+        "offset": "0xe88014",
+        "fields": [
+          "motions",
+          "lastFrame",
+          "deadline",
+          "speed",
+          "frameSpeed",
+          "budget",
+          "platter",
+          "recoveryFrames",
+          "recoveryWake"
+        ]
+      },
+      {
+        "type": "InkPlayback",
+        "context": "DesktopControl.InkPlayback",
+        "kind": "class",
+        "offset": "0xe882f0",
+        "fields": [
+          "view",
+          "speedMultiplier",
+          "smoothing",
+          "tools",
+          "previewing",
+          "enabledTools",
+          "textBackground",
+          "active",
+          "failure",
+          "onChange"
+        ]
+      },
+      {
+        "type": "InkTracking",
+        "context": "DesktopControl.InkTracking",
+        "kind": "class",
+        "offset": "0xe885c4",
+        "fields": [
+          "view",
+          "display",
+          "changed",
+          "poll",
+          "windows",
+          "windowPolling",
+          "pointerObservation",
+          "hoverWindowFrame",
+          "edgeInset",
+          "closeRegion",
+          "closeRegionFrame",
+          "originalCloseFrame",
+          "closeLink",
+          "shownAt",
+          "closePanel",
+          "passthrough",
+          "onHide"
+        ]
+      },
+      {
+        "type": "TaskStateCheckpoint",
+        "context": "SkydiveTransceiver.TaskStateCheckpoint",
+        "kind": "struct",
+        "offset": "0xe89f68",
+        "fields": [
+          "revision",
+          "lastUpdateID"
+        ]
+      },
+      {
+        "type": "HistoryItem",
+        "context": "SkydiveTransceiver.HistoryItem",
+        "kind": "struct",
+        "offset": "0xe8a044",
+        "fields": [
+          "id",
+          "kind",
+          "taskIDs",
+          "created",
+          "expiresAt",
+          "revision",
+          "text",
+          "ciphertext",
+          "_attachments"
+        ]
+      },
+      {
+        "type": "HistoryAttachmentChunk",
+        "context": "SkydiveTransceiver.HistoryAttachmentChunk",
+        "kind": "struct",
+        "offset": "0xe8a2bc",
+        "fields": [
+          "transferID",
+          "attachmentID",
+          "index",
+          "count",
+          "data"
+        ]
+      },
+      {
+        "type": "HistoryAttachmentAssembler",
+        "context": "SkydiveTransceiver.HistoryAttachmentAssembler",
+        "kind": "struct",
+        "offset": "0xe8a348",
+        "fields": [
+          "transferID",
+          "attachment",
+          "bytes",
+          "nextIndex",
+          "count"
+        ]
+      },
+      {
+        "type": "HistoryPageRequest",
+        "context": "SkydiveTransceiver.HistoryPageRequest",
+        "kind": "struct",
+        "offset": "0xe8a394",
+        "fields": [
+          "originRevision",
+          "pageIndex",
+          "stream"
+        ]
+      },
+      {
+        "type": "SkydiveAppBootstrap",
+        "context": "SkydiveTransceiver.SkydiveAppBootstrap",
+        "kind": "struct",
+        "offset": "0xe8a598",
+        "fields": [
+          "model",
+          "messages",
+          "context",
+          "reasoningEffort",
+          "elapsedCredit",
+          "symbolicHotKeys",
+          "previews",
+          "canvases",
+          "ink",
+          "stateSnapshot",
+          "submissionID",
+          "history",
+          "stateCheckpoint",
+          "frameTelemetry",
+          "inspect",
+          "reserving"
+        ]
+      },
+      {
+        "type": "Transport",
+        "context": "SkydiveTransceiver.SkydiveAppBootstrap.Answer.Transport",
+        "kind": "struct",
+        "offset": "0xe8a77c",
+        "fields": [
+          "type",
+          "sdp"
+        ]
+      },
+      {
+        "type": "SkydiveAppEvent",
+        "context": "SkydiveTransceiver.SkydiveAppEvent",
+        "kind": "multi-payload enum",
+        "offset": "0xe8a810",
+        "fields": [
+          "created",
+          "attachmentRequest",
+          "attachmentChunk",
+          "attachmentUnavailable",
+          "historyRequest",
+          "memoryUpdate",
+          "memoryUpdateChunk",
+          "accepted",
+          "commands",
+          "label",
+          "safetyStarted",
+          "safetyFinished",
+          "tool",
+          "inspectStarted",
+          "frameTelemetry",
+          "error",
+          "closed"
+        ]
+      },
+      {
+        "type": "SafetyOutcome",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.SafetyOutcome",
+        "kind": "enum",
+        "offset": "0xe8a8ec",
+        "fields": [
+          "allowed",
+          "blocked",
+          "cancelled",
+          "unavailable"
+        ]
+      },
+      {
+        "type": "CloseReason",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.CloseReason",
+        "kind": "enum",
+        "offset": "0xe8a92c",
+        "fields": [
+          "clientClosed",
+          "expired",
+          "protocolError",
+          "serverClosed"
+        ]
+      },
+      {
+        "type": "FrameTokenTotals",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.FrameTokenTotals",
+        "kind": "struct",
+        "offset": "0xe8a96c",
+        "fields": [
+          "inputTokens",
+          "outputTokens"
+        ]
+      },
+      {
+        "type": "FrameTelemetry",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.FrameTelemetry",
+        "kind": "struct",
+        "offset": "0xe8a994",
+        "fields": [
+          "eventID",
+          "frameID",
+          "inputVideoCaptureNTPMilliseconds",
+          "metrics",
+          "frameTokenTotals"
+        ]
+      },
+      {
+        "type": "Metrics",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.FrameTelemetry.Metrics",
+        "kind": "struct",
+        "offset": "0xe8a9e0",
+        "fields": [
+          "service",
+          "engine"
+        ]
+      },
+      {
+        "type": "Update",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Update",
+        "kind": "struct",
+        "offset": "0xe8aa08",
+        "fields": [
+          "op",
+          "id",
+          "inputVideoCaptureNTPMilliseconds",
+          "command",
+          "preview",
+          "beginsTyping",
+          "append",
+          "inkPreview",
+          "points"
+        ]
+      },
+      {
+        "type": "Operation",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Update.Operation",
+        "kind": "enum",
+        "offset": "0xe8aa84",
+        "fields": [
+          "begin",
+          "delta",
+          "ready",
+          "cancelled"
+        ]
+      },
+      {
+        "type": "Placement",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Placement",
+        "kind": "struct",
+        "offset": "0xe8aac4",
+        "fields": [
+          "at",
+          "style"
+        ]
+      },
+      {
+        "type": "Ink",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Ink",
+        "kind": "struct",
+        "offset": "0xe8aaec",
+        "fields": [
+          "tool",
+          "gesture",
+          "color",
+          "size",
+          "speed",
+          "points",
+          "text"
+        ]
+      },
+      {
+        "type": "Command",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Command",
+        "kind": "struct",
+        "offset": "0xe8ab50",
+        "fields": [
+          "body",
+          "kind",
+          "ink",
+          "waitTimestamp"
+        ]
+      },
+      {
+        "type": "Kind",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Command.Kind",
+        "kind": "enum",
+        "offset": "0xe8ab90",
+        "fields": [
+          "move",
+          "click",
+          "drag",
+          "scroll",
+          "press",
+          "hold",
+          "hotkey",
+          "text",
+          "sleep",
+          "wait",
+          "stop",
+          "hangup",
+          "release",
+          "inspect",
+          "box",
+          "fill",
+          "rect",
+          "line",
+          "platter",
+          "circle",
+          "arc",
+          "polyline",
+          "label",
+          "canvas",
+          "ink",
+          "angle",
+          "confirm",
+          "cancelConfirmation",
+          "canvasList",
+          "clearAnnotations",
+          "activate",
+          "dismiss",
+          "finish"
+        ]
+      },
+      {
+        "type": "RejectedReply",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.RejectedReply",
+        "kind": "struct",
+        "offset": "0xe8ad2c",
+        "fields": [
+          "reason",
+          "eventType"
+        ]
+      },
+      {
+        "type": "Style",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Style",
+        "kind": "struct",
+        "offset": "0xe8ad54",
+        "fields": [
+          "fill",
+          "stroke",
+          "color",
+          "width",
+          "textStyle"
+        ]
+      },
+      {
+        "type": "Point",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Point",
+        "kind": "struct",
+        "offset": "0xe8ada0",
+        "fields": [
+          "x",
+          "y"
+        ]
+      },
+      {
+        "type": "Tool",
+        "context": "Tool",
+        "kind": "enum",
+        "offset": "0xe8adc8",
+        "fields": [
+          "pen",
+          "pen2",
+          "pen3",
+          "pen4",
+          "pen5",
+          "pen6",
+          "pen7",
+          "bg",
+          "eraser",
+          "selection",
+          "text1"
+        ]
+      },
+      {
+        "type": "Gesture",
+        "context": "Gesture",
+        "kind": "enum",
+        "offset": "0xe8ae5c",
+        "fields": [
+          "stroke",
+          "hold",
+          "lift",
+          "move",
+          "down",
+          "on",
+          "off",
+          "copy",
+          "cut",
+          "paste"
+        ]
+      },
+      {
+        "type": "CodingKeys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Style.CodingKeys",
+        "kind": "enum",
+        "offset": "0xe8aee4",
+        "fields": [
+          "fill",
+          "stroke",
+          "color",
+          "width",
+          "textStyle"
+        ]
+      },
+      {
+        "type": "Keys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Command.Keys",
+        "kind": "enum",
+        "offset": "0xe8af30",
+        "fields": [
+          "type",
+          "x",
+          "y",
+          "absolute",
+          "relative",
+          "button",
+          "dy",
+          "dx",
+          "key",
+          "character",
+          "name",
+          "text",
+          "ms",
+          "from",
+          "to",
+          "center",
+          "radius",
+          "points",
+          "at",
+          "origin",
+          "size",
+          "title",
+          "style",
+          "degrees",
+          "timestamp",
+          "action",
+          "drawingID",
+          "canvasID",
+          "start",
+          "end",
+          "taskID"
+        ]
+      },
+      {
+        "type": "Keys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Update.Keys",
+        "kind": "enum",
+        "offset": "0xe8b140",
+        "fields": [
+          "op",
+          "command",
+          "preview",
+          "append",
+          "field",
+          "commandType",
+          "id",
+          "inputVideoCaptureNTPMilliseconds"
+        ]
+      },
+      {
+        "type": "Keys",
+        "context": "SkydiveTransceiver.SkydiveAppEvent.Keys",
+        "kind": "enum",
+        "offset": "0xe8b24c",
+        "fields": [
+          "history",
+          "windowIndex",
+          "type",
+          "session",
+          "id",
+          "updates",
+          "title",
+          "outcome",
+          "explanation",
+          "error",
+          "code",
+          "message",
+          "reason",
+          "delivery",
+          "clientEventID",
+          "batch",
+          "update",
+          "chunk",
+          "stateRevision",
+          "submissionID",
+          "labelID",
+          "checkID",
+          "callID",
+          "frameTokenTotals",
+          "inputVideoCaptureNTPMilliseconds"
+        ]
+      },
+      {
+        "type": "HistoryDeferredTasks",
+        "context": "SkydiveTransceiver.HistoryDeferredTasks",
+        "kind": "struct",
+        "offset": "0xe8b388",
+        "fields": [
+          "ids",
+          "visibleCount",
+          "submissionIDs",
+          "wireBytes"
+        ]
+      },
+      {
+        "type": "HistoryDeferredFiles",
+        "context": "SkydiveTransceiver.HistoryDeferredFiles",
+        "kind": "struct",
+        "offset": "0xe8b3c8",
+        "fields": [
+          "taskID",
+          "count",
+          "wireBytes"
+        ]
+      },
+      {
+        "type": "TaskStateSnapshot",
+        "context": "SkydiveTransceiver.TaskStateSnapshot",
+        "kind": "struct",
+        "offset": "0xe8b3fc",
+        "fields": [
+          "version",
+          "revision",
+          "lastUpdateID",
+          "nextTaskID",
+          "tasks",
+          "files",
+          "deferredTasks",
+          "_items",
+          "_deferredFiles"
+        ]
+      },
+      {
+        "type": "TaskStateFile",
+        "context": "SkydiveTransceiver.TaskStateFile",
+        "kind": "struct",
+        "offset": "0xe8b58c",
+        "fields": [
+          "id",
+          "ownerTaskID",
+          "revision",
+          "ciphertext",
+          "referencedTaskIDs",
+          "_referencedItemIDs"
+        ]
+      },
+      {
+        "type": "TaskStateMutationAssembler",
+        "context": "SkydiveTransceiver.TaskStateMutationAssembler",
+        "kind": "struct",
+        "offset": "0xe8b6ac",
+        "fields": [
+          "updateID",
+          "count",
+          "nextIndex",
+          "bytes"
+        ]
+      },
+      {
+        "type": "CodingKeys",
+        "context": "SkydiveTransceiver.TaskStateMutation.CodingKeys",
+        "kind": "enum",
+        "offset": "0xe8b8ec",
+        "fields": [
+          "updateID",
+          "baseRevision",
+          "originEventID",
+          "nextTaskID",
+          "upsertTasks",
+          "deleteTaskIDs",
+          "upsertFiles",
+          "deleteFileIDs",
+          "upsertItems",
+          "deleteItemIDs"
+        ]
+      },
+      {
+        "type": "CommandCompletionTiming",
+        "context": "SkydiveTransceiver.CommandCompletionTiming",
+        "kind": "struct",
+        "offset": "0xe8ba74",
+        "fields": [
+          "readyToStartMilliseconds",
+          "executionMilliseconds",
+          "readyAt",
+          "observedAt"
+        ]
+      },
+      {
+        "type": "CommandTiming",
+        "context": "CommandTiming",
+        "kind": "struct",
+        "offset": "0xe8bab4",
+        "fields": [
+          "command_id",
+          "input_video_capture_ntp_ms",
+          "capture_to_ready_ms",
+          "ready_to_start_ms",
+          "execution_ms"
+        ]
+      },
+      {
+        "type": "ExternalScreenFrame",
+        "context": "SkydiveTransceiver.ExternalScreenFrame",
+        "kind": "7",
+        "offset": "0xe8c068",
+        "fields": [
+          "pixels",
+          "sei",
+          "forceKeyFrame",
+          "displayGeneration",
+          "onEncoded"
+        ]
+      },
+      {
+        "type": "ExternalScreenEncoder",
+        "context": "SkydiveTransceiver.ExternalScreenEncoder",
+        "kind": "7",
+        "offset": "0xe8c0f8",
+        "fields": [
+          "keyframes",
+          "configuration",
+          "displayGeneration",
+          "preparedSettings"
+        ]
+      },
+      {
+        "type": "FrameMetadata",
+        "context": "FrameMetadata",
+        "kind": "7",
+        "offset": "0xe8c148",
+        "fields": [
+          "sei",
+          "keyframeRequest",
+          "onEncoded"
+        ]
+      },
+      {
+        "type": "Outbound",
+        "context": "StatisticsCounters.Outbound",
+        "kind": "struct",
+        "offset": "0xe8c400",
+        "fields": [
+          "packets",
+          "retransmittedPackets",
+          "bytes",
+          "targetBitrate",
+          "totalSendDelay"
+        ]
+      },
+      {
+        "type": "EncodedFrame",
+        "context": "SkydiveTransceiver.TransceiverPeer.EncodedFrame",
+        "kind": "struct",
+        "offset": "0xe8c798",
+        "fields": [
+          "data",
+          "width",
+          "height",
+          "keyFrame",
+          "acceptedAt"
+        ]
+      }
+    ],
+    "schema": {
+      "state": {
+        "offset": "0xebfc40",
+        "columns": [
+          "singleton",
+          "revision",
+          "last_update_id",
+          "last_digest",
+          "writer_epoch",
+          "next_task_id",
+          "import_id",
+          "import_started",
+          "last_receipt_id",
+          "last_receipt_revision"
+        ]
+      },
+      "pending": {
+        "offset": "0xebfdf5",
+        "columns": [
+          "sequence",
+          "id",
+          "kind",
+          "payload",
+          "accepted"
+        ]
+      },
+      "tasks": {
+        "offset": "0xebfe98",
+        "columns": [
+          "id",
+          "record",
+          "wire_bytes"
+        ]
+      },
+      "files": {
+        "offset": "0xebff11",
+        "columns": [
+          "id",
+          "owner_task_id",
+          "revision",
+          "ciphertext",
+          "wire_bytes"
+        ]
+      },
+      "file_task_refs": {
+        "offset": "0xec0028",
+        "columns": [
+          "file_id",
+          "task_id"
+        ]
+      },
+      "history_items": {
+        "offset": "0xec01aa",
+        "columns": [
+          "id",
+          "kind",
+          "created",
+          "expires_at",
+          "revision",
+          "record"
+        ]
+      },
+      "file_item_refs": {
+        "offset": "0xec02f5",
+        "columns": [
+          "file_id",
+          "item_id"
+        ]
+      },
+      "history_blobs": {
+        "offset": "0xec0416",
+        "columns": [
+          "id",
+          "item_id",
+          "media_type",
+          "byte_count",
+          "sealed"
+        ]
+      },
+      "history_session": {
+        "offset": "0xec056a",
+        "columns": [
+          "singleton",
+          "number",
+          "id",
+          "confirmed",
+          "activity",
+          "writer_pid",
+          "writer_process"
+        ]
+      }
+    },
+    "substring_offsets": {
+      "media": {
+        "video_queue_to_send_ms": "0xeb3ee0",
+        "offer_to_data_channel_open_ms": "0xeb4640",
+        "input_video_capture_ntp_ms": "0xea6ce0",
+        "webrtc_frame_timestamp_ns": "0xeb4790"
+      },
+      "observation": {
+        "input_frame_received_ts": "0xeb4540",
+        "input_frame_enqueued_ts": "0xeb4560",
+        "polling_for_input_frame_ms": "0xeb4600",
+        "wait_to_inject_ms": "0xeb3e80",
+        "input_prepare_ms": "0xeb3ea0",
+        "input_frame_injected_ts": "0xeb4580",
+        "n_input_embeddings": "0xeb4620",
+        "frame_completed_ts": "0xeb45a0"
+      },
+      "timing": {
+        "capture_to_first_accepted_token_ms": "0xeb46b0",
+        "first_action_dispatch_ms": "0xd9c840",
+        "execution_ms": "0xea6d32",
+        "speech_to_first_action_ms": "0xd9c7ea",
+        "submit_to_first_action_ms": "0xd9c78d"
+      },
+      "control": {
+        "computer.commands": "0xeb4360",
+        "computer.command.results": "0xeb4400",
+        "computer.input.nack": "0xeb53b0",
+        "computer.inspect.started": "0xeb4440",
+        "inspection_pending": "0xeb5300",
+        "inspection_timeout": "0xeb53d0"
+      },
+      "continuity": {
+        "task.activate": "0xed803f",
+        "task.finish": "0xed805a",
+        "task.dismiss": "0xed804d",
+        "memory.history.request": "0xed80b0",
+        "memory.history.page": "0xed7810",
+        "memory.attachment.request": "0xed7780",
+        "memory.attachment.chunk": "0xed77c0",
+        "compaction_count": "0xd9cd28"
+      },
+      "geometry": {
+        "display_points_per_pixel": "0xed4340",
+        "window_frame_screen_points": "0xed4530"
+      },
+      "diagnostics": {
+        "Skipped command without a current display picture.": "0xebb760",
+        "Keyboard focus changed during model input.": "0xec1100",
+        "Released held input while waiting for a new display frame.": "0xebd980",
+        "Annotation changed. Check a fresh picture before clicking.": "0xed4660",
+        "Drawing sizes use picture pixels, the same units as click coordinates.": "0xed5560",
+        "Display IDs in thumbnail order (left,top,right,bottom in desktop points):": "0xeb3ab0",
+        "Remote video exceeded the model queue.": "0xeb1f70",
+        "The remote supports H.264 or H.265.": "0xeb9290",
+        "Input tokens reported by inference across completed frames.": "0xeb4e90",
+        "Skipped Skydive command: stale input context.": "0xebb870",
+        "The model has fallen too far behind the video. Disconnect and reconnect.": "0xeb1f20",
+        "Cannot negotiate Opus and H.264.": "0xed9110",
+        "ScreenCaptureKit could not identify Skydive to hide its windows.": "0xeb2340"
+      },
+      "execution_and_storage": {
+        "Overlapping typing command.": "0xebb810",
+        "Command before typing completed.": "0xebb7a0",
+        "Expected Skydive command batch ": "0xeb5390",
+        "batch_seq": "0xed8412",
+        "review_cancelled": "0xeb52e0",
+        "Could not acquire keyboard focus for Secure Input:": "0xec1240",
+        "macOS did not transfer keyboard focus to Skydive.": "0xec1280",
+        "cgEventPointerLock": "0xea4c80",
+        "ioHIDPostEvent": "0xea4c93",
+        "ioHIDManager": "0xea4ca2",
+        "PRAGMA journal_mode=WAL": "0xeba0c0",
+        "CREATE TABLE IF NOT EXISTS rtc_reservation": "0xebfad0"
+      },
+      "transport_and_context": {
+        "WebRTC-ForceDtls13/Enabled/WebRTC-Sctp-Snap/Enabled/WebRTC-IceHandshakeDtls/Enabled/WebRTC-ProbingScreenshareBwe/2.0,2875,80,40,-60,3/WebRTC-Pacer-PadInSilence/Enabled/WebRTC-Bwe-ProbingBehavior/min_packet_size:0/": "0xed9140",
+        "window_index": "0xed83ab",
+        "{\"type\":\"audio_clear\"}": "0xed8df0"
+      }
+    }
+  }
+}

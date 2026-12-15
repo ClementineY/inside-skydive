@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" role="img" aria-labelledby="title"><title id="title">Reading a field descriptor</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="215" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">Reading a field descriptor</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">FIELD INDEX</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<text x="157" y="106" fill="#51e1ec" font-size="23" font-weight="700" text-anchor="middle">Context</text>
+<text x="157" y="144" fill="#eef7ff" font-size="19" font-weight="400" text-anchor="middle">Module and parent type</text>
+<text x="157" y="173" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">When resolvable</text>
+<path d="M276 129L323 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M315 123L323 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M315 135L323 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<text x="450" y="106" fill="#83b5ff" font-size="23" font-weight="700" text-anchor="middle">Offset</text>
+<text x="450" y="144" fill="#eef7ff" font-size="19" font-weight="400" text-anchor="middle">Position in each file</text>
+<text x="450" y="173" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">Hexadecimal bytes</text>
+<path d="M569 129L616 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M608 123L616 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M608 135L616 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<text x="743" y="106" fill="#ff91bd" font-size="23" font-weight="700" text-anchor="middle">Members</text>
+<text x="743" y="144" fill="#eef7ff" font-size="19" font-weight="400" text-anchor="middle">Fields or enum cases</text>
+<text x="743" y="173" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">Declaration order</text>
+</g></svg>

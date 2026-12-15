@@ -1,0 +1,1194 @@
+{
+  "earlier": {
+    "0xe64104": {
+      "type": "SkydiveStatsig",
+      "type_slot": "0xed5c08",
+      "nominal": "0xdc7764",
+      "members": 10
+    },
+    "0xe647b8": {
+      "type": "FrameDisplay",
+      "type_slot": "0xed5c30",
+      "nominal": "0xdc7974",
+      "members": 5
+    },
+    "0xe6476c": {
+      "type": "PictureMode",
+      "type_slot": "0xed5c34",
+      "nominal": "0xdc7998",
+      "members": 5
+    },
+    "0xe64804": {
+      "type": "LocalDisplayCapture",
+      "type_slot": "0xed5c38",
+      "nominal": "0xdc79bc",
+      "members": 9
+    },
+    "0xe64880": {
+      "type": "ThumbnailBatch",
+      "type_slot": "0xed5c40",
+      "nominal": "0xdc79f4",
+      "members": 5
+    },
+    "0xe6495c": {
+      "type": "Display",
+      "type_slot": "0xed5c50",
+      "nominal": "0xdc7ab0",
+      "members": 5
+    },
+    "0xe64be0": {
+      "type": "InspectionLayout",
+      "type_slot": "0xed5c6c",
+      "nominal": "0xdc7be4",
+      "members": 2
+    },
+    "0xe64c08": {
+      "type": "MultiDisplayComposition",
+      "type_slot": "0xed5c70",
+      "nominal": "0xdc7c00",
+      "members": 9
+    },
+    "0xe68a28": {
+      "type": "KeyboardFocus",
+      "type_slot": "0xed5fc0",
+      "nominal": "0xdca3b4",
+      "members": 2
+    },
+    "0xe68d04": {
+      "type": "UserInputInterruption",
+      "type_slot": "0xed5fe0",
+      "nominal": "0xdca4f8",
+      "members": 5
+    },
+    "0xe68df4": {
+      "type": "Observation",
+      "type_slot": "0xed5fe4",
+      "nominal": "0xdca540",
+      "members": 4
+    },
+    "0xe68dc0": {
+      "type": "Activity",
+      "type_slot": "0xed5fe8",
+      "nominal": "0xdca55c",
+      "members": 3
+    },
+    "0xe68d50": {
+      "type": "State",
+      "type_slot": "0xed5fec",
+      "nominal": "0xdca580",
+      "members": 8
+    },
+    "0xe68e34": {
+      "type": "Boundary",
+      "type_slot": "0xed5ff0",
+      "nominal": "0xdca5a4",
+      "members": 4
+    },
+    "0xe68ec4": {
+      "type": "FrameKey",
+      "type_slot": "0xed6004",
+      "nominal": "0xdca65c",
+      "members": 2
+    },
+    "0xe68fcc": {
+      "type": "Stage",
+      "type_slot": "0xed6014",
+      "nominal": "0xdca6ec",
+      "members": 12
+    },
+    "0xe695b4": {
+      "type": "TransceiverAudioSpan",
+      "type_slot": "0xed6068",
+      "nominal": "0xdcaa98",
+      "members": 5
+    },
+    "0xe69fa8": {
+      "type": "SkydiveAppSession",
+      "type_slot": "0xed60f0",
+      "nominal": "0xdcb08c",
+      "members": 34
+    },
+    "0xe6a1f8": {
+      "type": "Picture",
+      "type_slot": "0xed60f4",
+      "nominal": "0xdcb0d4",
+      "members": 3
+    },
+    "0xe6a150": {
+      "type": "Inspection",
+      "type_slot": "0xed6100",
+      "nominal": "0xdcb130",
+      "members": 5
+    },
+    "0xe6c16c": {
+      "type": "LocalAnnotationBoard",
+      "type_slot": "0xed62d4",
+      "nominal": "0xdcc930",
+      "members": 2
+    },
+    "0xe6c194": {
+      "type": "AppEventQueues",
+      "type_slot": "0xed62d8",
+      "nominal": "0xdcc94c",
+      "members": 6
+    },
+    "0xe6c250": {
+      "type": "Write",
+      "type_slot": "0xed62dc",
+      "nominal": "0xdcc994",
+      "members": 6
+    },
+    "0xe6c1ec": {
+      "type": "Action",
+      "type_slot": "0xed62e0",
+      "nominal": "0xdcc9b0",
+      "members": 7
+    },
+    "0xe6c304": {
+      "type": "Preview",
+      "type_slot": "0xed62e4",
+      "nominal": "0xdcc9e8",
+      "members": 4
+    },
+    "0xe6c2c4": {
+      "type": "InkPreview",
+      "type_slot": "0xed62e8",
+      "nominal": "0xdcca0c",
+      "members": 4
+    },
+    "0xe6c344": {
+      "type": "LiveTyping",
+      "type_slot": "0xed62ec",
+      "nominal": "0xdcca30",
+      "members": 7
+    },
+    "0xe6c3a8": {
+      "type": "PrimaryHistoryRestore",
+      "type_slot": "0xed62f4",
+      "nominal": "0xdcca74",
+      "members": 5
+    },
+    "0xe6c3f4": {
+      "type": "PendingAppAttachments",
+      "type_slot": "0xed62f8",
+      "nominal": "0xdcca90",
+      "members": 5
+    },
+    "0xe6de04": {
+      "type": "Curve",
+      "type_slot": "0xed63d8",
+      "nominal": "0xdcd494",
+      "members": 3
+    },
+    "0xe6dfc0": {
+      "type": "Snapshot",
+      "type_slot": "0xed63f8",
+      "nominal": "0xdcd650",
+      "members": 14
+    },
+    "0xe6e0f8": {
+      "type": "Kind",
+      "type_slot": "0xed63fc",
+      "nominal": "0xdcd678",
+      "members": 4
+    },
+    "0xe6ff78": {
+      "type": "InputScope",
+      "type_slot": null,
+      "nominal": "0xdce9dc",
+      "members": 5
+    },
+    "0xe70fd8": {
+      "type": "KeyboardTaps",
+      "type_slot": "0xed66c8",
+      "nominal": "0xdcf89c",
+      "members": 3
+    },
+    "0xe75864": {
+      "type": "ScreenVideoEncoder",
+      "type_slot": "0xed6b24",
+      "nominal": "0xdd3b20",
+      "members": 8
+    },
+    "0xe7ae3c": {
+      "type": "ClickPacing",
+      "type_slot": "0xed72c0",
+      "nominal": "0xdd9f6c",
+      "members": 3
+    },
+    "0xe7ae70": {
+      "type": "Phase",
+      "type_slot": "0xed72c4",
+      "nominal": "0xdd9fb4",
+      "members": 3
+    },
+    "0xe7aea4": {
+      "type": "Review",
+      "type_slot": "0xed72c8",
+      "nominal": "0xdd9fd8",
+      "members": 7
+    },
+    "0xe7af34": {
+      "type": "LocalCommandExecutor",
+      "type_slot": "0xed72d0",
+      "nominal": "0xdda070",
+      "members": 7
+    },
+    "0xe7af98": {
+      "type": "CursorSpeed",
+      "type_slot": "0xed72d4",
+      "nominal": "0xdda0ac",
+      "members": 3
+    },
+    "0xe7afcc": {
+      "type": "DesktopActionKind",
+      "type_slot": "0xed72d8",
+      "nominal": "0xdda0c8",
+      "members": 7
+    },
+    "0xe7b030": {
+      "type": "DesktopAction",
+      "type_slot": "0xed72dc",
+      "nominal": "0xdda0e4",
+      "members": 19
+    },
+    "0xe7b150": {
+      "type": "Canvas",
+      "type_slot": "0xed72e8",
+      "nominal": "0xdda17c",
+      "members": 5
+    },
+    "0xe7b1e0": {
+      "type": "DesktopDrawing",
+      "type_slot": "0xed72f4",
+      "nominal": "0xdda1f0",
+      "members": 16
+    },
+    "0xe7b2b0": {
+      "type": "Kind",
+      "type_slot": "0xed72f8",
+      "nominal": "0xdda20c",
+      "members": 9
+    },
+    "0xe7b3b8": {
+      "type": "DesktopDrawingOverlay",
+      "type_slot": "0xed7300",
+      "nominal": "0xdda290",
+      "members": 14
+    },
+    "0xe7b470": {
+      "type": "Target",
+      "type_slot": "0xed7304",
+      "nominal": "0xdda2cc",
+      "members": 2
+    },
+    "0xe7b628": {
+      "type": "DesktopInput",
+      "type_slot": "0xed731c",
+      "nominal": "0xdda43c",
+      "members": 27
+    },
+    "0xe7b830": {
+      "type": "ReplyProgress",
+      "type_slot": "0xed732c",
+      "nominal": "0xdda504",
+      "members": 13
+    },
+    "0xe7b8dc": {
+      "type": "InputScope",
+      "type_slot": "0xed7330",
+      "nominal": "0xdda54c",
+      "members": 5
+    },
+    "0xe7b950": {
+      "type": "InputGuard",
+      "type_slot": "0xed7338",
+      "nominal": "0xdda584",
+      "members": 8
+    },
+    "0xe7bf44": {
+      "type": "InkTool",
+      "type_slot": "0xed73b0",
+      "nominal": "0xddab5c",
+      "members": 11
+    },
+    "0xe7c040": {
+      "type": "Stroke",
+      "type_slot": "0xed73c4",
+      "nominal": "0xddabfc",
+      "members": 9
+    },
+    "0xe7c230": {
+      "type": "InkMotion",
+      "type_slot": "0xed73d8",
+      "nominal": "0xddacac",
+      "members": 18
+    },
+    "0xe7c334": {
+      "type": "InkPacing",
+      "type_slot": "0xed73e0",
+      "nominal": "0xddad28",
+      "members": 9
+    },
+    "0xe7c5c4": {
+      "type": "InkPlayback",
+      "type_slot": "0xed7404",
+      "nominal": "0xddaedc",
+      "members": 10
+    },
+    "0xe7c898": {
+      "type": "InkTracking",
+      "type_slot": "0xed7420",
+      "nominal": "0xddb048",
+      "members": 17
+    },
+    "0xe7e23c": {
+      "type": "TaskStateCheckpoint",
+      "type_slot": "0xed75b8",
+      "nominal": "0xddc194",
+      "members": 2
+    },
+    "0xe7e318": {
+      "type": "HistoryItem",
+      "type_slot": "0xed75c8",
+      "nominal": "0xddc204",
+      "members": 9
+    },
+    "0xe7e590": {
+      "type": "HistoryAttachmentChunk",
+      "type_slot": "0xed75e8",
+      "nominal": "0xddc2e4",
+      "members": 5
+    },
+    "0xe7e61c": {
+      "type": "HistoryAttachmentAssembler",
+      "type_slot": "0xed75f0",
+      "nominal": "0xddc31c",
+      "members": 5
+    },
+    "0xe7e668": {
+      "type": "HistoryPageRequest",
+      "type_slot": "0xed75f4",
+      "nominal": "0xddc338",
+      "members": 3
+    },
+    "0xe7e86c": {
+      "type": "SkydiveAppBootstrap",
+      "type_slot": "0xed7618",
+      "nominal": "0xddc484",
+      "members": 16
+    },
+    "0xe7ea50": {
+      "type": "Transport",
+      "type_slot": "0xed7628",
+      "nominal": "0xddc504",
+      "members": 2
+    },
+    "0xe7eae4": {
+      "type": "SkydiveAppEvent",
+      "type_slot": "0xed7638",
+      "nominal": "0xddc584",
+      "members": 17
+    },
+    "0xe7ebc0": {
+      "type": "SafetyOutcome",
+      "type_slot": "0xed763c",
+      "nominal": "0xddc5a0",
+      "members": 4
+    },
+    "0xe7ec00": {
+      "type": "CloseReason",
+      "type_slot": "0xed7640",
+      "nominal": "0xddc5bc",
+      "members": 4
+    },
+    "0xe7ec40": {
+      "type": "FrameTokenTotals",
+      "type_slot": "0xed7644",
+      "nominal": "0xddc5d8",
+      "members": 2
+    },
+    "0xe7ec68": {
+      "type": "FrameTelemetry",
+      "type_slot": "0xed7648",
+      "nominal": "0xddc5f4",
+      "members": 5
+    },
+    "0xe7ecb4": {
+      "type": "Metrics",
+      "type_slot": "0xed764c",
+      "nominal": "0xddc610",
+      "members": 2
+    },
+    "0xe7ecdc": {
+      "type": "Update",
+      "type_slot": "0xed7650",
+      "nominal": "0xddc62c",
+      "members": 9
+    },
+    "0xe7ed58": {
+      "type": "Operation",
+      "type_slot": "0xed7654",
+      "nominal": "0xddc648",
+      "members": 4
+    },
+    "0xe7ed98": {
+      "type": "Placement",
+      "type_slot": "0xed7658",
+      "nominal": "0xddc664",
+      "members": 2
+    },
+    "0xe7edc0": {
+      "type": "Ink",
+      "type_slot": "0xed765c",
+      "nominal": "0xddc680",
+      "members": 7
+    },
+    "0xe7ee24": {
+      "type": "Command",
+      "type_slot": "0xed7660",
+      "nominal": "0xddc69c",
+      "members": 4
+    },
+    "0xe7ee64": {
+      "type": "Kind",
+      "type_slot": "0xed7664",
+      "nominal": "0xddc6b8",
+      "members": 33
+    },
+    "0xe7f130": {
+      "type": "Gesture",
+      "type_slot": "0xed7668",
+      "nominal": "0xddc6dc",
+      "members": 10
+    },
+    "0xe7f09c": {
+      "type": "Tool",
+      "type_slot": "0xed766c",
+      "nominal": "0xddc700",
+      "members": 11
+    },
+    "0xe7f074": {
+      "type": "Point",
+      "type_slot": "0xed7670",
+      "nominal": "0xddc71c",
+      "members": 2
+    },
+    "0xe7f028": {
+      "type": "Style",
+      "type_slot": "0xed7674",
+      "nominal": "0xddc738",
+      "members": 5
+    },
+    "0xe7f000": {
+      "type": "RejectedReply",
+      "type_slot": "0xed7678",
+      "nominal": "0xddc754",
+      "members": 2
+    },
+    "0xe7f520": {
+      "type": "Keys",
+      "type_slot": "0xed767c",
+      "nominal": "0xddc770",
+      "members": 25
+    },
+    "0xe7f414": {
+      "type": "Keys",
+      "type_slot": "0xed768c",
+      "nominal": "0xddc7f8",
+      "members": 8
+    },
+    "0xe7f204": {
+      "type": "Keys",
+      "type_slot": "0xed7698",
+      "nominal": "0xddc85c",
+      "members": 31
+    },
+    "0xe7f1b8": {
+      "type": "CodingKeys",
+      "type_slot": "0xed769c",
+      "nominal": "0xddc878",
+      "members": 5
+    },
+    "0xe7f65c": {
+      "type": "HistoryDeferredTasks",
+      "type_slot": "0xed76a0",
+      "nominal": "0xddc894",
+      "members": 4
+    },
+    "0xe7f69c": {
+      "type": "HistoryDeferredFiles",
+      "type_slot": "0xed76a4",
+      "nominal": "0xddc8b0",
+      "members": 3
+    },
+    "0xe7f6d0": {
+      "type": "TaskStateSnapshot",
+      "type_slot": "0xed76a8",
+      "nominal": "0xddc8cc",
+      "members": 9
+    },
+    "0xe7f860": {
+      "type": "TaskStateFile",
+      "type_slot": "0xed76b8",
+      "nominal": "0xddc93c",
+      "members": 6
+    },
+    "0xe7f980": {
+      "type": "TaskStateMutationAssembler",
+      "type_slot": "0xed76c4",
+      "nominal": "0xddc990",
+      "members": 4
+    },
+    "0xe7fbc0": {
+      "type": "CodingKeys",
+      "type_slot": "0xed76c8",
+      "nominal": "0xddc9ac",
+      "members": 10
+    },
+    "0xe7fd48": {
+      "type": "CommandCompletionTiming",
+      "type_slot": "0xed76ec",
+      "nominal": "0xddcaf4",
+      "members": 4
+    },
+    "0xe7fd88": {
+      "type": "CommandTiming",
+      "type_slot": "0xed76f0",
+      "nominal": "0xddcb24",
+      "members": 5
+    },
+    "0xe8033c": {
+      "type": "ExternalScreenFrame",
+      "type_slot": "0xed7760",
+      "nominal": "0xddcf00",
+      "members": 5
+    },
+    "0xe803cc": {
+      "type": "ExternalScreenEncoder",
+      "type_slot": "0xed776c",
+      "nominal": "0xddcfb4",
+      "members": 4
+    },
+    "0xe8041c": {
+      "type": "FrameMetadata",
+      "type_slot": "0xed7774",
+      "nominal": "0xddd01c",
+      "members": 3
+    },
+    "0xe806d4": {
+      "type": "Outbound",
+      "type_slot": "0xed7790",
+      "nominal": "0xddd13c",
+      "members": 5
+    },
+    "0xe80a6c": {
+      "type": "EncodedFrame",
+      "type_slot": "0xed77c4",
+      "nominal": "0xddd3b0",
+      "members": 5
+    }
+  },
+  "later": {
+    "0xe6fbc4": {
+      "type": "SkydiveStatsig",
+      "type_slot": "0xee1b44",
+      "nominal": "0xdd3000",
+      "members": 10
+    },
+    "0xe70278": {
+      "type": "FrameDisplay",
+      "type_slot": "0xee1b6c",
+      "nominal": "0xdd3210",
+      "members": 5
+    },
+    "0xe7022c": {
+      "type": "PictureMode",
+      "type_slot": "0xee1b70",
+      "nominal": "0xdd3234",
+      "members": 5
+    },
+    "0xe702c4": {
+      "type": "LocalDisplayCapture",
+      "type_slot": "0xee1b74",
+      "nominal": "0xdd3258",
+      "members": 9
+    },
+    "0xe70340": {
+      "type": "ThumbnailBatch",
+      "type_slot": "0xee1b7c",
+      "nominal": "0xdd3290",
+      "members": 5
+    },
+    "0xe7041c": {
+      "type": "Display",
+      "type_slot": "0xee1b8c",
+      "nominal": "0xdd334c",
+      "members": 5
+    },
+    "0xe706a0": {
+      "type": "InspectionLayout",
+      "type_slot": "0xee1ba8",
+      "nominal": "0xdd3480",
+      "members": 2
+    },
+    "0xe706c8": {
+      "type": "MultiDisplayComposition",
+      "type_slot": "0xee1bac",
+      "nominal": "0xdd349c",
+      "members": 9
+    },
+    "0xe744f4": {
+      "type": "KeyboardFocus",
+      "type_slot": "0xee1efc",
+      "nominal": "0xdd5c50",
+      "members": 2
+    },
+    "0xe747d0": {
+      "type": "UserInputInterruption",
+      "type_slot": "0xee1f1c",
+      "nominal": "0xdd5d94",
+      "members": 5
+    },
+    "0xe748c0": {
+      "type": "Observation",
+      "type_slot": "0xee1f20",
+      "nominal": "0xdd5ddc",
+      "members": 4
+    },
+    "0xe7488c": {
+      "type": "Activity",
+      "type_slot": "0xee1f24",
+      "nominal": "0xdd5df8",
+      "members": 3
+    },
+    "0xe7481c": {
+      "type": "State",
+      "type_slot": "0xee1f28",
+      "nominal": "0xdd5e1c",
+      "members": 8
+    },
+    "0xe74900": {
+      "type": "Boundary",
+      "type_slot": "0xee1f2c",
+      "nominal": "0xdd5e40",
+      "members": 4
+    },
+    "0xe74990": {
+      "type": "FrameKey",
+      "type_slot": "0xee1f40",
+      "nominal": "0xdd5ef8",
+      "members": 2
+    },
+    "0xe74a98": {
+      "type": "Stage",
+      "type_slot": "0xee1f50",
+      "nominal": "0xdd5f88",
+      "members": 12
+    },
+    "0xe74b88": {
+      "type": "ContextWindowHistory",
+      "type_slot": "0xee1f5c",
+      "nominal": "0xdd5fdc",
+      "members": 5
+    },
+    "0xe75080": {
+      "type": "TransceiverAudioSpan",
+      "type_slot": "0xee1fa4",
+      "nominal": "0xdd6334",
+      "members": 5
+    },
+    "0xe75a74": {
+      "type": "SkydiveAppSession",
+      "type_slot": "0xee202c",
+      "nominal": "0xdd6928",
+      "members": 34
+    },
+    "0xe75cc4": {
+      "type": "Picture",
+      "type_slot": "0xee2030",
+      "nominal": "0xdd6970",
+      "members": 3
+    },
+    "0xe75c1c": {
+      "type": "Inspection",
+      "type_slot": "0xee203c",
+      "nominal": "0xdd69cc",
+      "members": 5
+    },
+    "0xe7658c": {
+      "type": "OnboardingDockLayout",
+      "type_slot": "0xee20d8",
+      "nominal": "0xdd71fc",
+      "members": 8
+    },
+    "0xe77e28": {
+      "type": "LocalAnnotationBoard",
+      "type_slot": "0xee222c",
+      "nominal": "0xdd8328",
+      "members": 2
+    },
+    "0xe77e50": {
+      "type": "AppEventQueues",
+      "type_slot": "0xee2230",
+      "nominal": "0xdd8344",
+      "members": 6
+    },
+    "0xe77f0c": {
+      "type": "Write",
+      "type_slot": "0xee2234",
+      "nominal": "0xdd838c",
+      "members": 6
+    },
+    "0xe77ea8": {
+      "type": "Action",
+      "type_slot": "0xee2238",
+      "nominal": "0xdd83a8",
+      "members": 7
+    },
+    "0xe77fc0": {
+      "type": "Preview",
+      "type_slot": "0xee223c",
+      "nominal": "0xdd83e0",
+      "members": 4
+    },
+    "0xe77f80": {
+      "type": "InkPreview",
+      "type_slot": "0xee2240",
+      "nominal": "0xdd8404",
+      "members": 4
+    },
+    "0xe78000": {
+      "type": "LiveTyping",
+      "type_slot": "0xee2244",
+      "nominal": "0xdd8428",
+      "members": 7
+    },
+    "0xe78064": {
+      "type": "PrimaryHistoryRestore",
+      "type_slot": "0xee224c",
+      "nominal": "0xdd846c",
+      "members": 5
+    },
+    "0xe780b0": {
+      "type": "PendingAppAttachments",
+      "type_slot": "0xee2250",
+      "nominal": "0xdd8488",
+      "members": 5
+    },
+    "0xe79ac0": {
+      "type": "Curve",
+      "type_slot": "0xee2330",
+      "nominal": "0xdd8e8c",
+      "members": 3
+    },
+    "0xe79c7c": {
+      "type": "Snapshot",
+      "type_slot": "0xee2350",
+      "nominal": "0xdd9048",
+      "members": 14
+    },
+    "0xe79db4": {
+      "type": "Kind",
+      "type_slot": "0xee2354",
+      "nominal": "0xdd9070",
+      "members": 4
+    },
+    "0xe7bc58": {
+      "type": "InputScope",
+      "type_slot": null,
+      "nominal": "0xdda3d4",
+      "members": 5
+    },
+    "0xe7ccb8": {
+      "type": "KeyboardTaps",
+      "type_slot": "0xee2620",
+      "nominal": "0xddb294",
+      "members": 3
+    },
+    "0xe81544": {
+      "type": "ScreenVideoEncoder",
+      "type_slot": "0xee2a7c",
+      "nominal": "0xddf518",
+      "members": 8
+    },
+    "0xe86b1c": {
+      "type": "ClickPacing",
+      "type_slot": "0xee3218",
+      "nominal": "0xde5964",
+      "members": 3
+    },
+    "0xe86b50": {
+      "type": "Phase",
+      "type_slot": "0xee321c",
+      "nominal": "0xde59ac",
+      "members": 3
+    },
+    "0xe86b84": {
+      "type": "Review",
+      "type_slot": "0xee3220",
+      "nominal": "0xde59d0",
+      "members": 7
+    },
+    "0xe86c14": {
+      "type": "LocalCommandExecutor",
+      "type_slot": "0xee3228",
+      "nominal": "0xde5a68",
+      "members": 7
+    },
+    "0xe86c78": {
+      "type": "CursorSpeed",
+      "type_slot": "0xee322c",
+      "nominal": "0xde5aa4",
+      "members": 3
+    },
+    "0xe86cac": {
+      "type": "DesktopActionKind",
+      "type_slot": "0xee3230",
+      "nominal": "0xde5ac0",
+      "members": 7
+    },
+    "0xe86d10": {
+      "type": "DesktopAction",
+      "type_slot": "0xee3234",
+      "nominal": "0xde5adc",
+      "members": 19
+    },
+    "0xe86e30": {
+      "type": "Canvas",
+      "type_slot": "0xee3240",
+      "nominal": "0xde5b74",
+      "members": 5
+    },
+    "0xe86ec0": {
+      "type": "DesktopDrawing",
+      "type_slot": "0xee324c",
+      "nominal": "0xde5be8",
+      "members": 16
+    },
+    "0xe86f90": {
+      "type": "Kind",
+      "type_slot": "0xee3250",
+      "nominal": "0xde5c04",
+      "members": 9
+    },
+    "0xe87098": {
+      "type": "DesktopDrawingOverlay",
+      "type_slot": "0xee3258",
+      "nominal": "0xde5c88",
+      "members": 14
+    },
+    "0xe87150": {
+      "type": "Target",
+      "type_slot": "0xee325c",
+      "nominal": "0xde5cc4",
+      "members": 2
+    },
+    "0xe87308": {
+      "type": "DesktopInput",
+      "type_slot": "0xee3274",
+      "nominal": "0xde5e34",
+      "members": 27
+    },
+    "0xe87510": {
+      "type": "ReplyProgress",
+      "type_slot": "0xee3284",
+      "nominal": "0xde5efc",
+      "members": 13
+    },
+    "0xe875bc": {
+      "type": "InputScope",
+      "type_slot": "0xee3288",
+      "nominal": "0xde5f44",
+      "members": 5
+    },
+    "0xe87630": {
+      "type": "InputGuard",
+      "type_slot": "0xee3290",
+      "nominal": "0xde5f7c",
+      "members": 8
+    },
+    "0xe87c24": {
+      "type": "InkTool",
+      "type_slot": "0xee3308",
+      "nominal": "0xde6554",
+      "members": 11
+    },
+    "0xe87d20": {
+      "type": "Stroke",
+      "type_slot": "0xee331c",
+      "nominal": "0xde65f4",
+      "members": 9
+    },
+    "0xe87f10": {
+      "type": "InkMotion",
+      "type_slot": "0xee3330",
+      "nominal": "0xde66a4",
+      "members": 18
+    },
+    "0xe88014": {
+      "type": "InkPacing",
+      "type_slot": "0xee3338",
+      "nominal": "0xde6720",
+      "members": 9
+    },
+    "0xe882f0": {
+      "type": "InkPlayback",
+      "type_slot": "0xee3360",
+      "nominal": "0xde68f0",
+      "members": 10
+    },
+    "0xe885c4": {
+      "type": "InkTracking",
+      "type_slot": "0xee337c",
+      "nominal": "0xde6a5c",
+      "members": 17
+    },
+    "0xe89f68": {
+      "type": "TaskStateCheckpoint",
+      "type_slot": "0xee3514",
+      "nominal": "0xde7ba8",
+      "members": 2
+    },
+    "0xe8a044": {
+      "type": "HistoryItem",
+      "type_slot": "0xee3524",
+      "nominal": "0xde7c18",
+      "members": 9
+    },
+    "0xe8a2bc": {
+      "type": "HistoryAttachmentChunk",
+      "type_slot": "0xee3544",
+      "nominal": "0xde7cf8",
+      "members": 5
+    },
+    "0xe8a348": {
+      "type": "HistoryAttachmentAssembler",
+      "type_slot": "0xee354c",
+      "nominal": "0xde7d30",
+      "members": 5
+    },
+    "0xe8a394": {
+      "type": "HistoryPageRequest",
+      "type_slot": "0xee3550",
+      "nominal": "0xde7d4c",
+      "members": 3
+    },
+    "0xe8a598": {
+      "type": "SkydiveAppBootstrap",
+      "type_slot": "0xee3574",
+      "nominal": "0xde7e98",
+      "members": 16
+    },
+    "0xe8a77c": {
+      "type": "Transport",
+      "type_slot": "0xee3584",
+      "nominal": "0xde7f18",
+      "members": 2
+    },
+    "0xe8a810": {
+      "type": "SkydiveAppEvent",
+      "type_slot": "0xee3594",
+      "nominal": "0xde7f98",
+      "members": 17
+    },
+    "0xe8a8ec": {
+      "type": "SafetyOutcome",
+      "type_slot": "0xee3598",
+      "nominal": "0xde7fb4",
+      "members": 4
+    },
+    "0xe8a92c": {
+      "type": "CloseReason",
+      "type_slot": "0xee359c",
+      "nominal": "0xde7fd0",
+      "members": 4
+    },
+    "0xe8a96c": {
+      "type": "FrameTokenTotals",
+      "type_slot": "0xee35a0",
+      "nominal": "0xde7fec",
+      "members": 2
+    },
+    "0xe8a994": {
+      "type": "FrameTelemetry",
+      "type_slot": "0xee35a4",
+      "nominal": "0xde8008",
+      "members": 5
+    },
+    "0xe8a9e0": {
+      "type": "Metrics",
+      "type_slot": "0xee35a8",
+      "nominal": "0xde8024",
+      "members": 2
+    },
+    "0xe8aa08": {
+      "type": "Update",
+      "type_slot": "0xee35ac",
+      "nominal": "0xde8040",
+      "members": 9
+    },
+    "0xe8aa84": {
+      "type": "Operation",
+      "type_slot": "0xee35b0",
+      "nominal": "0xde805c",
+      "members": 4
+    },
+    "0xe8aac4": {
+      "type": "Placement",
+      "type_slot": "0xee35b4",
+      "nominal": "0xde8078",
+      "members": 2
+    },
+    "0xe8aaec": {
+      "type": "Ink",
+      "type_slot": "0xee35b8",
+      "nominal": "0xde8094",
+      "members": 7
+    },
+    "0xe8ab50": {
+      "type": "Command",
+      "type_slot": "0xee35bc",
+      "nominal": "0xde80b0",
+      "members": 4
+    },
+    "0xe8ab90": {
+      "type": "Kind",
+      "type_slot": "0xee35c0",
+      "nominal": "0xde80cc",
+      "members": 33
+    },
+    "0xe8ae5c": {
+      "type": "Gesture",
+      "type_slot": "0xee35c4",
+      "nominal": "0xde80f0",
+      "members": 10
+    },
+    "0xe8adc8": {
+      "type": "Tool",
+      "type_slot": "0xee35c8",
+      "nominal": "0xde8114",
+      "members": 11
+    },
+    "0xe8ada0": {
+      "type": "Point",
+      "type_slot": "0xee35cc",
+      "nominal": "0xde8130",
+      "members": 2
+    },
+    "0xe8ad54": {
+      "type": "Style",
+      "type_slot": "0xee35d0",
+      "nominal": "0xde814c",
+      "members": 5
+    },
+    "0xe8ad2c": {
+      "type": "RejectedReply",
+      "type_slot": "0xee35d4",
+      "nominal": "0xde8168",
+      "members": 2
+    },
+    "0xe8b24c": {
+      "type": "Keys",
+      "type_slot": "0xee35d8",
+      "nominal": "0xde8184",
+      "members": 25
+    },
+    "0xe8b140": {
+      "type": "Keys",
+      "type_slot": "0xee35e8",
+      "nominal": "0xde820c",
+      "members": 8
+    },
+    "0xe8af30": {
+      "type": "Keys",
+      "type_slot": "0xee35f4",
+      "nominal": "0xde8270",
+      "members": 31
+    },
+    "0xe8aee4": {
+      "type": "CodingKeys",
+      "type_slot": "0xee35f8",
+      "nominal": "0xde828c",
+      "members": 5
+    },
+    "0xe8b388": {
+      "type": "HistoryDeferredTasks",
+      "type_slot": "0xee35fc",
+      "nominal": "0xde82a8",
+      "members": 4
+    },
+    "0xe8b3c8": {
+      "type": "HistoryDeferredFiles",
+      "type_slot": "0xee3600",
+      "nominal": "0xde82c4",
+      "members": 3
+    },
+    "0xe8b3fc": {
+      "type": "TaskStateSnapshot",
+      "type_slot": "0xee3604",
+      "nominal": "0xde82e0",
+      "members": 9
+    },
+    "0xe8b58c": {
+      "type": "TaskStateFile",
+      "type_slot": "0xee3614",
+      "nominal": "0xde8350",
+      "members": 6
+    },
+    "0xe8b6ac": {
+      "type": "TaskStateMutationAssembler",
+      "type_slot": "0xee3620",
+      "nominal": "0xde83a4",
+      "members": 4
+    },
+    "0xe8b8ec": {
+      "type": "CodingKeys",
+      "type_slot": "0xee3624",
+      "nominal": "0xde83c0",
+      "members": 10
+    },
+    "0xe8ba74": {
+      "type": "CommandCompletionTiming",
+      "type_slot": "0xee3648",
+      "nominal": "0xde8508",
+      "members": 4
+    },
+    "0xe8bab4": {
+      "type": "CommandTiming",
+      "type_slot": "0xee364c",
+      "nominal": "0xde8538",
+      "members": 5
+    },
+    "0xe8c068": {
+      "type": "ExternalScreenFrame",
+      "type_slot": "0xee36bc",
+      "nominal": "0xde8914",
+      "members": 5
+    },
+    "0xe8c0f8": {
+      "type": "ExternalScreenEncoder",
+      "type_slot": "0xee36c8",
+      "nominal": "0xde89c8",
+      "members": 4
+    },
+    "0xe8c148": {
+      "type": "FrameMetadata",
+      "type_slot": "0xee36d0",
+      "nominal": "0xde8a30",
+      "members": 3
+    },
+    "0xe8c400": {
+      "type": "Outbound",
+      "type_slot": "0xee36ec",
+      "nominal": "0xde8b50",
+      "members": 5
+    },
+    "0xe8c798": {
+      "type": "EncodedFrame",
+      "type_slot": "0xee3720",
+      "nominal": "0xde8dc4",
+      "members": 5
+    }
+  }
+}

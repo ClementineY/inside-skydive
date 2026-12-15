@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="title">
+<title id="title">One tick has 19 observations and four causal output positions. The input at one slot predicts the next label.</title>
+<rect width="900" height="250" rx="18" fill="#091929"/>
+<g font-family="Arial, sans-serif" font-size="18" fill="#eef7ff" text-anchor="middle">
+<text x="30" y="41" font-size="24" font-weight="bold" text-anchor="start">One tick, three predictions</text>
+<text x="868" y="40" fill="#51e1ec" text-anchor="end" font-size="15" font-weight="bold">BRANCH A</text>
+<path d="M30 60H870" stroke="#284158"/>
+<g fill="#b6cce1"><text x="71" y="101">Position</text><text x="71" y="149">Input</text><text x="71" y="211">Predict</text></g>
+<g fill="#51e1ec"><text x="301" y="101">0 – 18</text><rect x="139" y="119" width="324" height="45" rx="6"/></g>
+<g fill="#83b5ff"><text x="521" y="101">19</text><text x="618" y="101">20</text><text x="715" y="101">21</text><text x="812" y="101">22</text>
+<rect x="477" y="119" width="88" height="45" rx="6"/><rect x="574" y="119" width="88" height="45" rx="6"/><rect x="671" y="119" width="88" height="45" rx="6"/><rect x="768" y="119" width="88" height="45" rx="6"/></g>
+<g fill="#091929" font-weight="bold"><text x="301" y="148">Clock, state, 16 patches, cue</text><text x="521" y="148">OUT</text><text x="618" y="148">op</text><text x="715" y="148">x</text><text x="812" y="148">y</text></g>
+<text x="301" y="211" fill="#b6cce1">No prediction loss</text>
+<g fill="#ff91bd" font-size="21" font-weight="bold"><text x="521" y="211">op</text><text x="618" y="211">x</text><text x="715" y="211">y</text><text x="812" y="211">—</text></g>
+<path d="M521 169v16m-5-5 5 5 5-5M618 169v16m-5-5 5 5 5-5M715 169v16m-5-5 5 5 5-5" fill="none" stroke="#ff91bd" stroke-width="2"/>
+</g></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" role="img" aria-labelledby="title"><title id="title">How much history accumulates in ten minutes?</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="272" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">How much history accumulates in ten minutes?</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">TOKEN ESTIMATES</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<text x="31" y="106" fill="#eef7ff" font-size="19" font-weight="700" text-anchor="start">4 × 64 + audio</text>
+<rect x="214" y="89" width="16.0601806640625" height="19" rx="3" fill="#51e1ec"/>
+<text x="244.0601806640625" y="106" fill="#51e1ec" font-size="19" font-weight="700" text-anchor="start">161,100</text>
+<text x="31" y="152" fill="#eef7ff" font-size="19" font-weight="700" text-anchor="start">2 × 768</text>
+<rect x="214" y="135" width="91.875" height="19" rx="3" fill="#83b5ff"/>
+<text x="319.875" y="152" fill="#83b5ff" font-size="19" font-weight="700" text-anchor="start">921,600</text>
+<text x="31" y="198" fill="#eef7ff" font-size="19" font-weight="700" text-anchor="start">4 × 2,048</text>
+<rect x="214" y="181" width="490.0" height="19" rx="3" fill="#ff91bd"/>
+<text x="718.0" y="198" fill="#ff91bd" font-size="19" font-weight="700" text-anchor="start">4,915,200</text>
+<text x="31" y="246" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="start">Frames per second × tokens per frame. The first stream adds 12.5 audio positions per second.</text>
+</g></svg>

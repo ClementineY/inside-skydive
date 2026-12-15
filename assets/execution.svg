@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="476" viewBox="0 0 880 476" role="img" aria-labelledby="t d">
+<title id="t">Two paths through the Mac client</title><desc id="d">An incoming update reaches the app queues. Actions carry display and instruction state into an input check. Writes carry task records to storage. A correction can interrupt an action independently.</desc>
+<defs></defs>
+<rect width="880" height="476" rx="20" fill="#091929"/>
+<g fill="none" stroke="#b0c6dd" stroke-width="2">
+<path d="M440 86V110H232V147"/><path d="M440 86V110H648V147"/>
+<path d="M232 218V257"/><path d="M232 329V375"/><path d="M648 218V375"/>
+<path d="M446 293H410" stroke-dasharray="5 4"/>
+</g>
+<g stroke-width="1.8">
+<rect x="248" y="22" width="384" height="64" rx="12" fill="#103548" stroke="#52e5f6"/>
+<g fill="#112e50" stroke="#72aaff"><rect x="57" y="152" width="350" height="66" rx="12"/><rect x="473" y="152" width="350" height="66" rx="12"/><rect x="473" y="380" width="350" height="68" rx="12"/></g>
+<g fill="#381d32" stroke="#ff86b8"><rect x="57" y="262" width="350" height="67" rx="12"/><rect x="57" y="380" width="350" height="68" rx="12"/></g>
+</g>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#f2f8ff" font-size="21" font-weight="bold">
+<text x="440" y="49" fill="#52e5f6">Incoming update</text>
+<text x="232" y="179" fill="#8ebcff">Action queue</text><text x="648" y="179" fill="#8ebcff">Write queue</text>
+<text x="232" y="289" fill="#ff99c3">Input guard</text><text x="232" y="407" fill="#ff99c3">Local effect</text>
+<text x="648" y="407" fill="#8ebcff">Task store</text>
+<g font-weight="normal" font-size="17" fill="#e1edf9">
+<text x="440" y="71">Command, preview or text</text><text x="232" y="202">Display, steering and observation</text><text x="648" y="202">Memory, attachments and receipts</text>
+<text x="232" y="312">Is the action still current?</text><text x="523" y="287" fill="#ff99c3">User</text><text x="523" y="307" fill="#ff99c3">correction</text>
+<text x="232" y="431">Click, type or draw</text><text x="648" y="431">Revisions, files and history</text></g></g><path d="M225 137l7 10 7-10 M641 137l7 10 7-10 M225 247l7 10 7-10 M225 365l7 10 7-10 M641 365l7 10 7-10 M420 286l-10 7 10 7" fill="none" stroke="#b0c6dd" stroke-width="2.4" stroke-linejoin="round"/></svg>

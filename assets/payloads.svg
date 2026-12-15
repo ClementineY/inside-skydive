@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="265" viewBox="0 0 900 265" role="img" aria-labelledby="title"><title id="title">Two metadata payloads, one picture</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="265" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">Two metadata payloads, one picture</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">PROPOSED FORMAT</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<text x="30" y="115" fill="#eef7ff" font-size="21" font-weight="700" text-anchor="start">Time</text>
+<rect x="135" y="87" width="254" height="42" rx="4" fill="#51e1ec"/>
+<text x="263" y="114" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">Identifier</text>
+<rect x="391" y="87" width="126" height="42" rx="4" fill="#83b5ff"/>
+<text x="455" y="114" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">NTP</text>
+<rect x="519" y="87" width="126" height="42" rx="4" fill="#ff91bd"/>
+<text x="583" y="114" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">Submit</text>
+<rect x="647" y="87" width="126" height="42" rx="4" fill="#83b5ff"/>
+<text x="711" y="114" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">Display</text>
+<text x="785" y="115" fill="#eef7ff" font-size="18" font-weight="700" text-anchor="start">40 B</text>
+<text x="30" y="175" fill="#eef7ff" font-size="21" font-weight="700" text-anchor="start">View</text>
+<rect x="135" y="147" width="254" height="42" rx="4" fill="#51e1ec"/>
+<text x="263" y="174" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">Identifier</text>
+<rect x="391" y="147" width="30" height="42" rx="4" fill="#83b5ff"/>
+<text x="407" y="174" fill="#091929" font-size="15" font-weight="700" text-anchor="middle">IDs</text>
+<rect x="423" y="147" width="62" height="42" rx="4" fill="#ff91bd"/>
+<text x="455" y="174" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">x</text>
+<rect x="487" y="147" width="62" height="42" rx="4" fill="#ff91bd"/>
+<text x="519" y="174" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">y</text>
+<text x="561" y="175" fill="#eef7ff" font-size="18" font-weight="700" text-anchor="start">26 B</text>
+<text x="30" y="231" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">Each identifier occupies 16 bytes. Lengths exclude the type, size and video framing.</text>
+</g></svg>

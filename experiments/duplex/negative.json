@@ -1,0 +1,32 @@
+{
+  "torch": "2.8.0",
+  "device": "cpu",
+  "steps": 0,
+  "seed": 7,
+  "results": [
+    {
+      "branch": "A",
+      "parameters": 18597,
+      "future_max": 0.0,
+      "cache_max": 3.5762786865234375e-07,
+      "instruction_pairs": 0,
+      "visual_pairs": 0,
+      "interruption_pairs": 0,
+      "total_pairs": 240,
+      "passed": false,
+      "seconds": 0.87
+    },
+    {
+      "branch": "B",
+      "parameters": 18760,
+      "future_max": 0.0,
+      "cache_max": 2.384185791015625e-07,
+      "instruction_pairs": 0,
+      "visual_pairs": 0,
+      "interruption_pairs": 0,
+      "total_pairs": 240,
+      "passed": false,
+      "seconds": 0.38
+    }
+  ]
+}

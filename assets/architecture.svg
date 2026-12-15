@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="t"><title id="t">Inside Skydive • capture, streaming, command updates and local execution</title>
+<rect x="0" y="0" width="1000" height="610" rx="22" fill="#081829" stroke="none" stroke-width="1.5"/>
+<text x="40" y="52" fill="#50e5f1" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start">INSIDE SKYDIVE</text>
+<text x="956" y="52" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="end">macOS   /   1002518 + 1002552</text>
+<text x="39" y="105" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="39" font-weight="700" text-anchor="start">From a live screen to a local action</text>
+<path d="M40 130H960" fill="none" stroke="#294056" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="40" y="171" fill="#50e5f1" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start">01    MAC  /  CAPTURE</text>
+<text x="367" y="171" fill="#82b6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start">02    SERVICE</text>
+<text x="695" y="171" fill="#ff90bc" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start">03    MAC  /  EXECUTION</text>
+<rect x="40" y="192" width="265" height="230" rx="14" fill="#0d303e" stroke="#50e5f1" stroke-width="1.5"/>
+<rect x="367" y="192" width="265" height="230" rx="14" fill="#102a49" stroke="#82b6ff" stroke-width="1.5"/>
+<rect x="695" y="192" width="265" height="230" rx="14" fill="#331e35" stroke="#ff90bc" stroke-width="1.5"/>
+<text x="57" y="238" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Display + audio</text>
+<text x="57" y="272" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Active view and thumbnails</text>
+<text x="57" y="348" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Frame metadata</text>
+<text x="57" y="382" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Capture time and geometry</text>
+<path d="M57 306h231" fill="none" stroke="#466179" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="384" y="238" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Live interpretation</text>
+<text x="384" y="272" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Desktop video and speech</text>
+<text x="384" y="348" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Action updates</text>
+<text x="384" y="382" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Command, preview or text</text>
+<path d="M384 306h231" fill="none" stroke="#466179" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="712" y="238" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Input guard</text>
+<text x="712" y="272" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Display, focus and steering</text>
+<text x="712" y="348" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Local effects</text>
+<text x="712" y="382" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Pointer, typing and ink</text>
+<path d="M712 306h231" fill="none" stroke="#466179" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M313 248H359m-9 -6l9 6-9 6" fill="none" stroke="#50e5f1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M640 357H662V248H687m-9 -6 9 6-9 6" fill="none" stroke="#82b6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M827 422V466H173V432m-7 9 7-9 7 9" fill="none" stroke="#50e5f1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="342" y="447" width="315" height="36" rx="12" fill="#081829" stroke="none" stroke-width="1.5"/>
+<text x="500" y="472" fill="#50e5f1" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">Later frames can show the result</text>
+<rect x="40" y="507" width="920" height="73" rx="12" fill="#10253a" stroke="none" stroke-width="1.5"/>
+<text x="60" y="537" fill="#ff90bc" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">User correction</text>
+<text x="60" y="562" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Changes the current request</text>
+<text x="395" y="537" fill="#82b6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Action queue</text>
+<text x="395" y="562" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Retains the observation</text>
+<text x="720" y="537" fill="#50e5f1" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Task store</text>
+<text x="720" y="562" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Keeps revision history</text>
+<path d="M350 522v42M674 522v42" fill="none" stroke="#395269" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

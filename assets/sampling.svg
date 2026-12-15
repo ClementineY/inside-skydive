@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-labelledby="title"><title id="title">Which picture enters the model?</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="284" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">Which picture enters the model?</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">ILLUSTRATIVE SCHEDULE</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<text x="28" y="104" fill="#eef7ff" font-size="19" font-weight="700" text-anchor="start">Captured</text>
+<rect x="202" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="230" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F0</text>
+<rect x="276" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="304" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F1</text>
+<rect x="350" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="378" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F2</text>
+<rect x="424" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="452" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F3</text>
+<rect x="498" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="526" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F4</text>
+<rect x="572" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="600" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F5</text>
+<rect x="646" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="674" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F6</text>
+<rect x="720" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="748" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F7</text>
+<rect x="794" y="78" width="57" height="36" rx="6" fill="#51e1ec"/>
+<text x="822" y="103" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F8</text>
+<text x="28" y="157" fill="#83b5ff" font-size="19" font-weight="700" text-anchor="start">Oldest first</text>
+<rect x="202" y="131" width="57" height="36" rx="6" fill="#83b5ff"/>
+<text x="230" y="156" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F0</text>
+<rect x="498" y="131" width="57" height="36" rx="6" fill="#83b5ff"/>
+<text x="526" y="156" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F1</text>
+<rect x="794" y="131" width="57" height="36" rx="6" fill="#83b5ff"/>
+<text x="822" y="156" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F2</text>
+<text x="28" y="210" fill="#ff91bd" font-size="19" font-weight="700" text-anchor="start">Latest only</text>
+<rect x="202" y="184" width="57" height="36" rx="6" fill="#ff91bd"/>
+<text x="230" y="209" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F0</text>
+<rect x="498" y="184" width="57" height="36" rx="6" fill="#ff91bd"/>
+<text x="526" y="209" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F4</text>
+<rect x="794" y="184" width="57" height="36" rx="6" fill="#ff91bd"/>
+<text x="822" y="209" fill="#091929" font-size="18" font-weight="700" text-anchor="middle">F8</text>
+<text x="30" y="261" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">Three reads, nine captures. The final read can return F2 or F8 under different policies.</text>
+</g></svg>

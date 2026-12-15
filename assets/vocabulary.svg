@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-labelledby="title"><title id="title">Three layers of the command vocabulary</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="248" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">Three layers of the command vocabulary</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">BOTH MAC BUILDS</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<text x="31" y="104" fill="#eef7ff" font-size="19" font-weight="700" text-anchor="start">Transport commands</text>
+<rect x="271" y="87" width="495" height="20" rx="4" fill="#51e1ec"/>
+<text x="780" y="105" fill="#51e1ec" font-size="21" font-weight="700" text-anchor="start">33</text>
+<text x="31" y="155" fill="#eef7ff" font-size="19" font-weight="700" text-anchor="start">Local actions</text>
+<rect x="271" y="138" width="285" height="20" rx="4" fill="#83b5ff"/>
+<text x="570" y="156" fill="#83b5ff" font-size="21" font-weight="700" text-anchor="start">19</text>
+<text x="31" y="206" fill="#eef7ff" font-size="19" font-weight="700" text-anchor="start">Action categories</text>
+<rect x="271" y="189" width="105" height="20" rx="4" fill="#ff91bd"/>
+<text x="390" y="207" fill="#ff91bd" font-size="21" font-weight="700" text-anchor="start">7</text>
+</g></svg>

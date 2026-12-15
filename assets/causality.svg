@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="302" viewBox="0 0 900 302" role="img" aria-labelledby="title"><title id="title">What may each prediction read?</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="302" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">What may each prediction read?</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">CAUSAL MASK</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<rect x="115" y="103" width="44" height="37" rx="4" fill="#51e1ec"/>
+<rect x="115" y="146" width="44" height="37" rx="4" fill="#83b5ff"/>
+<rect x="115" y="189" width="44" height="37" rx="4" fill="#83b5ff"/>
+<rect x="115" y="232" width="44" height="37" rx="4" fill="#83b5ff"/>
+<text x="137" y="92" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">t0</text>
+<text x="40" y="128" fill="#eef7ff" font-size="18" font-weight="700" text-anchor="start">t0</text>
+<rect x="164" y="103" width="44" height="37" rx="4" fill="#22394e"/>
+<rect x="164" y="146" width="44" height="37" rx="4" fill="#51e1ec"/>
+<rect x="164" y="189" width="44" height="37" rx="4" fill="#83b5ff"/>
+<rect x="164" y="232" width="44" height="37" rx="4" fill="#83b5ff"/>
+<text x="186" y="92" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">t1</text>
+<text x="40" y="171" fill="#eef7ff" font-size="18" font-weight="700" text-anchor="start">t1</text>
+<rect x="213" y="103" width="44" height="37" rx="4" fill="#22394e"/>
+<rect x="213" y="146" width="44" height="37" rx="4" fill="#22394e"/>
+<rect x="213" y="189" width="44" height="37" rx="4" fill="#51e1ec"/>
+<rect x="213" y="232" width="44" height="37" rx="4" fill="#83b5ff"/>
+<text x="235" y="92" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">t2</text>
+<text x="40" y="214" fill="#eef7ff" font-size="18" font-weight="700" text-anchor="start">t2</text>
+<rect x="262" y="103" width="44" height="37" rx="4" fill="#22394e"/>
+<rect x="262" y="146" width="44" height="37" rx="4" fill="#22394e"/>
+<rect x="262" y="189" width="44" height="37" rx="4" fill="#22394e"/>
+<rect x="262" y="232" width="44" height="37" rx="4" fill="#51e1ec"/>
+<text x="284" y="92" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">t3</text>
+<text x="40" y="257" fill="#eef7ff" font-size="18" font-weight="700" text-anchor="start">t3</text>
+<rect x="380" y="99" width="22" height="22" rx="4" fill="#83b5ff"/>
+<text x="419" y="117" fill="#eef7ff" font-size="20" font-weight="700" text-anchor="start">Earlier observations</text>
+<rect x="380" y="141" width="22" height="22" rx="4" fill="#51e1ec"/>
+<text x="419" y="159" fill="#eef7ff" font-size="20" font-weight="700" text-anchor="start">Current observation</text>
+<rect x="380" y="183" width="22" height="22" rx="4" fill="#22394e"/>
+<text x="419" y="201" fill="#eef7ff" font-size="20" font-weight="700" text-anchor="start">Future input blocked</text>
+<text x="380" y="258" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">Rows predict. Columns supply observations.</text>
+</g></svg>

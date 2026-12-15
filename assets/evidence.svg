@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" role="img" aria-labelledby="title"><title id="title">From release file to a checkable claim</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="215" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">From release file to a checkable claim</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">METHOD</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<text x="157" y="106" fill="#51e1ec" font-size="23" font-weight="700" text-anchor="middle">Mac release</text>
+<text x="157" y="144" fill="#eef7ff" font-size="19" font-weight="400" text-anchor="middle">Identify the build</text>
+<text x="157" y="173" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">Hash the executable</text>
+<path d="M276 129L323 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M315 123L323 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M315 135L323 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<text x="450" y="106" fill="#83b5ff" font-size="23" font-weight="700" text-anchor="middle">Swift metadata</text>
+<text x="450" y="144" fill="#eef7ff" font-size="19" font-weight="400" text-anchor="middle">Resolve types and fields</text>
+<text x="450" y="173" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">Record byte offsets</text>
+<path d="M569 129L616 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M608 123L616 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M608 135L616 129" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<text x="743" y="106" fill="#ff91bd" font-size="23" font-weight="700" text-anchor="middle">Comparison</text>
+<text x="743" y="144" fill="#eef7ff" font-size="19" font-weight="400" text-anchor="middle">Match signatures</text>
+<text x="743" y="173" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="middle">Flag differences</text>
+</g></svg>

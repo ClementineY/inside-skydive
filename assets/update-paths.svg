@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 384" role="img" aria-labelledby="title desc">
+<title id="title">Two references resolve to one Swift type</title>
+<desc id="desc">Build 1002518. The commands array directly names Update. Action.update points through a rebased slot to the same nominal descriptor at file offset 0xddc62c.</desc>
+<rect width="1080" height="384" rx="20" fill="#09152c"/>
+<g font-family="system-ui,sans-serif" fill="#f4f8ff">
+<text x="36" y="45" font-size="25" font-weight="700">Where an event meets the action queue</text>
+<text x="1040" y="44" text-anchor="end" font-size="16" fill="#abc8f8">1002518  /  ARM64</text>
+<g fill="#102746" stroke-width="1.5">
+<rect x="36" y="81" width="304" height="96" rx="13" stroke="#55e6ed"/>
+<rect x="36" y="210" width="304" height="96" rx="13" stroke="#ff87c3"/>
+<rect x="437" y="210" width="214" height="96" rx="13" stroke="#ff87c3"/>
+<rect x="754" y="116" width="290" height="151" rx="13" stroke="#75a6ff"/>
+</g>
+<g fill="none" stroke-width="3">
+<path stroke="#55e6ed" d="M340 129H685Q705 129 705 149Q705 166 725 166H745"/>
+<path stroke="#ff87c3" d="M340 258H428M651 258H685Q705 258 705 238Q705 218 725 218H745"/>
+</g>
+<path fill="#55e6ed" d="M752 166l-14-8v16Z"/>
+<path fill="#ff87c3" d="M435 258l-14-8v16ZM752 218l-14-8v16Z"/>
+<g font-size="16" font-weight="600">
+<text x="56" y="113" fill="#55e6ed">SkydiveAppEvent.commands</text>
+<text x="56" y="242" fill="#ff87c3">AppEventQueues.Action.update</text>
+<text x="457" y="242" fill="#ff87c3">Rebased pointer</text>
+<text x="778" y="152" fill="#98bcff">Nominal descriptor</text>
+<text x="418" y="115" fill="#55e6ed">Direct reference in array</text>
+</g>
+<g font-family="ui-monospace,Menlo,monospace" font-size="20">
+<text x="56" y="151">(UInt64, [Update])</text><text x="56" y="280">slot 0xe6c200</text>
+<text x="457" y="280">0xf908c8</text><text x="778" y="198" font-size="28">Update</text><text x="778" y="237">0xddc62c</text>
+</g>
+<text x="36" y="354" font-size="17" fill="#b9cce5">Arrows follow metadata references. They establish type identity and leave runtime ordering open.</text>
+</g></svg>

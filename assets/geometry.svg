@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="298" viewBox="0 0 900 298" role="img" aria-labelledby="title"><title id="title">A picture contains two coordinate spaces</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="298" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">A picture contains two coordinate spaces</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">DISPLAY COMPOSITION</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<rect x="33" y="83" width="430" height="186" rx="6" fill="#23425d"/>
+<rect x="42" y="92" width="322" height="168" rx="6" fill="#115064"/>
+<rect x="373" y="92" width="81" height="80" rx="6" fill="#204e82"/>
+<rect x="373" y="180" width="81" height="80" rx="6" fill="#204e82"/>
+<text x="202" y="139" fill="#51e1ec" font-size="22" font-weight="700" text-anchor="middle">Active display</text>
+<text x="202" y="228" fill="#eef7ff" font-size="18" font-weight="400" text-anchor="middle">Picture pixels</text>
+<text x="413" y="140" fill="#83b5ff" font-size="23" font-weight="700" text-anchor="middle">B</text>
+<text x="413" y="230" fill="#83b5ff" font-size="23" font-weight="700" text-anchor="middle">C</text>
+<path d="M182 177L222 177" stroke="#ff91bd" stroke-width="3" fill="none"/>
+<path d="M202 157L202 197" stroke="#ff91bd" stroke-width="3" fill="none"/>
+<path d="M481 175L533 175" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M525 169L533 175" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<path d="M525 181L533 175" stroke="#b6cce1" stroke-width="2" fill="none"/>
+<text x="556" y="119" fill="#83b5ff" font-size="21" font-weight="700" text-anchor="start">1   Locate the display</text>
+<text x="556" y="160" fill="#51e1ec" font-size="21" font-weight="700" text-anchor="start">2   Remove the offset</text>
+<text x="556" y="201" fill="#ff91bd" font-size="21" font-weight="700" text-anchor="start">3   Scale to desktop points</text>
+<text x="556" y="242" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">A thumbnail needs its own map.</text>
+</g></svg>

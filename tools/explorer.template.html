@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Inside Skydive · Binary evidence explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081829;color:#f1f7ff;font:16px/1.5 system-ui,sans-serif;--cyan:#53e2eb;--pink:#ff92bb;--blue:#89baff;--line:#28425a;--secondary:#b9cde1}
+main{max-width:1240px;margin:auto;padding:30px 4vw}header,nav,.row,.lookup{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row{justify-content:space-between}
+small,.tag,summary{font:600 13px/1.6 ui-monospace,monospace;color:var(--cyan);letter-spacing:.05em}
+h1{font-size:clamp(32px,4.5vw,52px);letter-spacing:-.045em;line-height:1.1;margin:20px 0 10px}
+p{color:var(--secondary);margin:5px 0 18px}button,input,select{font:inherit;border:1px solid #415d79;border-radius:9px;color:inherit;background:#10273d;padding:10px 14px;min-width:0}
+button,select,summary{cursor:pointer}button:hover,select:hover{border-color:var(--cyan)}:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+nav{margin:20px 0 15px;gap:8px}nav button{font-size:15px;font-weight:550}nav b{margin-left:9px;font:600 15px ui-monospace,monospace;color:var(--cyan)}
+nav button[aria-pressed=true]{background:var(--cyan);color:#082131;border-color:transparent}nav button[aria-pressed=true] b{color:inherit}
+.lookup input{flex:1;min-width:195px}input::placeholder{color:#a5bbd2}
+.grid{display:grid;grid-template-columns:minmax(270px,35%) minmax(0,1fr);border-radius:15px;border:1px solid var(--line);overflow:hidden;margin:18px 0;background:#0d2135}
+aside{border-right:1px solid var(--line)}#count{padding:14px 18px;color:var(--secondary);font-size:14px;border-bottom:1px solid var(--line)}
+#list{height:455px;overflow-y:auto;scrollbar-color:#45657e #0c1c2d}
+#list button{width:100%;text-align:left;background:none;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:12px 18px;overflow-wrap:anywhere}
+#list button[aria-current=true]{background:#173851;box-shadow:inset 4px 0 var(--cyan)}#list button:hover{background:#18324b}
+#list button:focus-visible{outline-offset:-4px}
+#list strong{font-size:16px}#list span{display:block;color:var(--secondary);font-size:13px;margin-top:3px}
+article{padding:24px;overflow-wrap:anywhere;max-height:510px;overflow:auto}
+h2{font-size:26px;line-height:1.17;letter-spacing:-.025em;margin:9px 0 18px}
+h3{font-size:15px;margin:22px 0 12px}article p{font-size:14px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:9px;padding:13px 15px;min-width:0}
+.card:last-child{border-top-color:var(--pink)}.card small{color:var(--blue)}.card:last-child small{color:var(--pink)}.card strong{display:block;font:600 21px/1.7 ui-monospace,monospace}.card span{color:var(--secondary);font-size:14px}
+#members{display:flex;flex-wrap:wrap;gap:6px}
+code{font:14px/1.6 ui-monospace,monospace;border:1px solid #305069;background:#122d43;border-radius:6px;padding:3px 8px;overflow-wrap:anywhere;max-width:100%}
+mark{background:#ffb6d3;color:#091929}summary{color:var(--blue);font-size:14px;letter-spacing:0}
+details p{max-width:90ch;margin:12px 0;font-size:15px}#empty{padding:22px}
+@media(max-width:720px){main{padding:18px 14px}nav{display:grid;grid-template-columns:1fr 1fr}nav button{font-size:13px;padding:9px 4px}nav b{margin-left:4px;font-size:13px}.grid{grid-template-columns:1fr}aside{border:0;border-bottom:1px solid var(--line)}#list{height:178px}article{padding:17px;max-height:none}.lookup input{flex-basis:100%}select{flex:1}h2{font-size:22px}.card{padding:10px}.card strong{font-size:17px}header{gap:3px}}
+</style>
+<main>
+<header><small>INSIDE SKYDIVE &nbsp; / &nbsp; MACOS</small><small>14–15 DEC 2026</small></header>
+<h1>Binary evidence explorer</h1>
+<p>Compare Swift types from two Mac releases. Search for a field like <b>displayGeneration</b> or try a file offset.</p>
+<nav aria-label="Build comparison"></nav>
+<div class="lookup"><input id="q" type="search" aria-label="Search types, members or offsets" placeholder="Search types, members or offsets"><select id="module" aria-label="Module"><option value="">All modules</option></select><button id="reset">Reset</button></div>
+<div class="grid"><aside><div id="count" role="status"></div><div id="list" aria-label="Matching descriptors"></div></aside>
+<article aria-label="Descriptor details"><div id="detail"><small id="badge"></small><h2 id="name"></h2>
+<div class="cards"><div class="card"><small>1002518</small><strong></strong><span></span></div><div class="card"><small>1002552</small><strong></strong><span></span></div></div>
+<h3 id="label"></h3><div id="members"></div><p id="note"></p></div>
+<p id="empty" hidden>No matching types. Clear the search or choose another build filter.</p></article></div>
+<details><summary>How the comparison works</summary>
+<p>The earlier release contains 1,829 resolved descriptors and the later one contains 1,838. Each match uses the short type name and ordered member names, counting repeated signatures separately. Identical context and kind break ties when possible. Duplicate matches may be ambiguous. Offsets are hexadecimal byte positions in the uncompressed executable.</p>
+<p>“Earlier only” and “Later only” refer to signatures. A changed member list can put the same type in both groups. Short names can have unresolved parents. The inventory includes embedded dependencies. No runtime traces or executable bytes are included.</p>
+</details>
+</main>
+<script>
+const data=/*INVENTORY*/;
+const $=id=>document.getElementById(id),list=$('list'),query=$('q'),select=$('module');
+const labels=['All signatures','Shared','Earlier only','Later only'];
+const statusOf=r=>r[2]?(r[3]?1:2):3;
+const group=x=>x&&x[0].includes('.')?x[0].split('.')[0]:'Unqualified';
+const full=r=>(r[3]||r[2])[0], modules=r=>r.slice(2).filter(Boolean).map(group);
+let chosen=data.findIndex(r=>full(r)==='SkydiveTransceiver.SkydiveAppEvent.Command.Kind'),mode=0;
+const initial=chosen;
+const ordered=data.map((r,i)=>i).sort((a,b)=>(a===initial?-1:b===initial?1:full(data[a]).localeCompare(full(data[b]))));
+const terms=data.map(r=>r.flat(2).join(' ').toLowerCase());
+for(const key of [...new Set(data.flatMap(modules))].sort())select.add(new Option(key,key));
+const controls=labels.map((label,i)=>{
+ let b=document.createElement('button');b.textContent=label;
+ let n=document.createElement('b');n.textContent=data.filter(r=>!i||statusOf(r)===i).length.toLocaleString('en-US');
+ b.append(n);b.onclick=()=>{mode=i;render()};document.querySelector('nav').append(b);return b
+});
+function show(i){
+ chosen=i;let r=data[i];$('detail').hidden=!r;$('empty').hidden=!!r;
+ list.querySelector('[aria-current=true]')?.removeAttribute('aria-current');
+ if(!r)return;
+ list.querySelector('[data-i="'+i+'"]')?.setAttribute('aria-current','true');
+ $('badge').textContent=labels[statusOf(r)].toUpperCase()+'  /  '+r[1].length+' MEMBERS';
+ $('name').textContent=full(r);
+ document.querySelectorAll('.card').forEach((c,j)=>{
+  let d=r[2+j];c.querySelector('strong').textContent=d?d[2]:'—';
+  c.querySelector('span').textContent=d?(d[1]==='7'?'descriptor kind 7':d[1])+(d[0]!==full(r)?' · '+d[0]:''):'Signature absent'
+ });
+ $('label').textContent='Members in declaration order';
+ $('members').replaceChildren(...r[1].map(x=>{let t=document.createElement('code');t.textContent=x;
+ if(query.value.trim()&&x.toLowerCase().includes(query.value.trim().toLowerCase())){let m=document.createElement('mark');m.textContent=x;t.replaceChildren(m)}return t}));
+ $('note').textContent=r[1].length?'':'No named members resolved.';
+ document.querySelector('article').scrollTop=0
+}
+function render(){
+ const q=query.value.trim().toLowerCase();
+ controls.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
+ const ids=ordered.filter(i=>(!mode||mode===statusOf(data[i]))&&(!select.value||modules(data[i]).includes(select.value))&&terms[i].includes(q));
+ $('count').textContent=ids.length.toLocaleString('en-US')+' matching '+(ids.length===1?'signature':'signatures');
+ list.replaceChildren(...ids.map(i=>{
+  let r=data[i],b=document.createElement('button'),t=document.createElement('strong'),s=document.createElement('span');
+  b.dataset.i=i;t.textContent=r[0];s.textContent=group(r[3]||r[2])+' · '+labels[statusOf(r)]+' · '+(r[3]||r[2])[2];
+  b.append(t,s);b.onclick=()=>show(i);return b
+ }));list.scrollTop=0;show(ids[0]??-1)
+}
+query.oninput=select.onchange=render;
+$('reset').onclick=()=>{mode=0;query.value='';select.value='';render()};
+render();
+</script></html>

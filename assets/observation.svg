@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="463" viewBox="0 0 1000 463" role="img" aria-labelledby="t"><title id="t">Two observation patterns • screenshot requests and continuous desktop video</title>
+<rect x="0" y="0" width="1000" height="463" rx="22" fill="#081829" stroke="none" stroke-width="1.5"/>
+<text x="36" y="53" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="32" font-weight="700" text-anchor="start">When can the model see a change?</text>
+<text x="36" y="92" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start">The screen changes while an action is still running.</text>
+<text x="36" y="164" fill="#82b6ff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">Screenshot loop</text>
+<text x="36" y="193" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Requested images</text>
+<rect x="260" y="182" width="672" height="28" rx="6" fill="#132d46" stroke="none" stroke-width="1.5"/>
+<rect x="383" y="182" width="380" height="28" rx="6" fill="#5e3049" stroke="none" stroke-width="1.5"/>
+<text x="573" y="202" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Action in progress</text>
+<rect x="260" y="141" width="130" height="30" rx="6" fill="#173e64" stroke="none" stroke-width="1.5"/>
+<text x="325" y="162" fill="#82b6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Screenshot</text>
+<rect x="802" y="141" width="130" height="30" rx="6" fill="#173e64" stroke="none" stroke-width="1.5"/>
+<text x="867" y="162" fill="#82b6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Screenshot</text>
+<path d="M399 156H793" fill="none" stroke="#6286a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
+<text x="36" y="305" fill="#50e5f1" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">Skydive</text>
+<text x="36" y="334" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Live desktop feed</text>
+<rect x="260" y="323" width="672" height="28" rx="6" fill="#132d46" stroke="none" stroke-width="1.5"/>
+<rect x="383" y="323" width="380" height="28" rx="6" fill="#5e3049" stroke="none" stroke-width="1.5"/>
+<text x="573" y="343" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Action in progress</text>
+<rect x="260" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="284" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="332" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="356" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="380" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="404" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="428" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="452" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="500" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="524" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="548" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="572" y="282" width="20" height="30" rx="4" fill="#1f8797" stroke="none" stroke-width="1.5"/>
+<rect x="596" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="620" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="644" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="668" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="692" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="716" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="740" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="764" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="788" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="812" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="836" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="860" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="884" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<rect x="908" y="282" width="20" height="30" rx="4" fill="#50e5f1" stroke="none" stroke-width="1.5"/>
+<path d="M594 123V178 M594 212V321 M594 354V365" fill="none" stroke="#ff90bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<rect x="508" y="222" width="172" height="37" rx="17" fill="#401f37" stroke="none" stroke-width="1.5"/>
+<text x="594" y="247" fill="#ff90bc" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Screen changes</text>
+<text x="36" y="405" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">A live feed can carry new information before the action finishes.</text>
+<text x="36" y="437" fill="#bdd1e5" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Conceptual sequence based on OpenAI’s launch description. Spacing does not represent elapsed time.</text>
+</svg>

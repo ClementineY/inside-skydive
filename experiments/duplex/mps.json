@@ -1,0 +1,32 @@
+{
+  "torch": "2.8.0",
+  "device": "mps",
+  "steps": 400,
+  "seed": 7,
+  "results": [
+    {
+      "branch": "A",
+      "parameters": 18597,
+      "future_max": 0.0,
+      "cache_max": 1.430511474609375e-06,
+      "instruction_pairs": 240,
+      "visual_pairs": 240,
+      "interruption_pairs": 240,
+      "total_pairs": 240,
+      "passed": true,
+      "seconds": 7.68
+    },
+    {
+      "branch": "B",
+      "parameters": 18760,
+      "future_max": 0.0,
+      "cache_max": 1.9073486328125e-06,
+      "instruction_pairs": 240,
+      "visual_pairs": 240,
+      "interruption_pairs": 240,
+      "total_pairs": 240,
+      "passed": true,
+      "seconds": 5.32
+    }
+  ]
+}

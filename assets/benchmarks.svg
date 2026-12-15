@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="274" viewBox="0 0 900 274" role="img" aria-labelledby="title"><title id="title">Two ways to measure speed</title><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="900" height="274" rx="18" fill="#091929"/>
+<text x="30" y="41" fill="#eef7ff" font-size="24" font-weight="700" text-anchor="start">Two ways to measure speed</text>
+<text x="868" y="40" fill="#51e1ec" font-size="15" font-weight="700" text-anchor="end">PUBLISHED RESULTS</text>
+<path d="M30 60L870 60" stroke="#284158" stroke-width="1" fill="none"/>
+<text x="32" y="99" fill="#eef7ff" font-size="21" font-weight="700" text-anchor="start">Visual cue → click</text>
+<text x="32" y="145" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">Default</text>
+<rect x="123" y="130" width="136.0" height="17" rx="4" fill="#83b5ff"/>
+<text x="269.0" y="146" fill="#83b5ff" font-size="18" font-weight="700" text-anchor="start">17×</text>
+<text x="32" y="193" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">Fastest</text>
+<rect x="123" y="178" width="208.0" height="17" rx="4" fill="#ff91bd"/>
+<text x="341.0" y="194" fill="#ff91bd" font-size="18" font-weight="700" text-anchor="start">26×</text>
+<text x="32" y="245" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="start">Speed relative to the earlier Fast tier</text>
+<text x="478" y="99" fill="#eef7ff" font-size="21" font-weight="700" text-anchor="start">Complete OSWorld task</text>
+<text x="478" y="145" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">Earlier</text>
+<rect x="569" y="130" width="208.0" height="17" rx="4" fill="#83b5ff"/>
+<text x="787.0" y="146" fill="#83b5ff" font-size="18" font-weight="700" text-anchor="start">≈11 min</text>
+<text x="478" y="193" fill="#b6cce1" font-size="18" font-weight="400" text-anchor="start">Skydive</text>
+<rect x="569" y="178" width="37.81818181818182" height="17" rx="4" fill="#ff91bd"/>
+<text x="616.8181818181819" y="194" fill="#ff91bd" font-size="18" font-weight="700" text-anchor="start">≈2 min</text>
+<text x="478" y="245" fill="#b6cce1" font-size="17" font-weight="400" text-anchor="start">Time per task · shorter is faster</text>
+<path d="M446 81L446 246" stroke="#284158" stroke-width="1" fill="none"/>
+</g></svg>
